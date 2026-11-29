@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   traceability:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
         with:
@@ -20,8 +20,10 @@ jobs:
           python-version: "3.14"
       - name: Install the pinned auditor and PDF extractor
         run: |
-          sudo apt-get update
-          sudo apt-get install -y poppler-utils
+          # Use Ubuntu's HTTPS origin when a regional runner mirror stalls.
+          printf '%s\n' 'https://archive.ubuntu.com/ubuntu' | sudo tee /etc/apt/apt-mirrors.txt >/dev/null
+          sudo apt-get -o Acquire::Retries=2 -o Acquire::https::Timeout=30 update
+          sudo apt-get -o Acquire::Retries=2 -o Acquire::https::Timeout=30 install -y poppler-utils
           python -m pip install 'git+https://github.com/ASSERT-KTH/osaudit.git@79e3bb737266e3162f66e4f213a4e985975bd5fb'
       - name: Audit the complete published paper
         run: osaudit
