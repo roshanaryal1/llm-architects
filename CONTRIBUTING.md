@@ -10,7 +10,9 @@ carefully-captured new AI response. Analysis PRs are also welcome.
 2. **Responses are verbatim.** Do not fix typos, reformat tables, shorten, or "clean up" a model's
    output. Reviewer commentary goes only in the clearly-marked `## Reviewer notes` section.
 3. **Everything is attributable and timestamped.** Fill the whole front-matter block.
-4. **No secrets, no large files.** Text only. CI rejects anything else.
+4. **No secrets, no large files.** Captures and analysis evidence are text only.
+   `paper/published.pdf` is the exception: the unchanged CC BY 4.0 version of
+   record, retained so the open-science audit checks the complete article.
 
 ## Adding a new model response
 
