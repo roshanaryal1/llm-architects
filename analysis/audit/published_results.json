@@ -1,0 +1,2607 @@
+{
+ "rater_exclusion": [
+  {
+   "score_set": "adjudicated (as reported)",
+   "rho_vs_adjudicated": 1.0,
+   "upper_same": true,
+   "lower_same": true,
+   "moved": "",
+   "moved_count": 0
+  },
+  {
+   "score_set": "canonical LLM rater only (GPT-5.6 Sol, clean D3/D4)",
+   "rho_vs_adjudicated": 0.843,
+   "upper_same": false,
+   "lower_same": false,
+   "moved": "deepseek-instant;gemini-3.1-pro;gpt-5;grok-4;kimi-instant;meta-llama-4",
+   "moved_count": 6
+  },
+  {
+   "score_set": "mean of the three LLM raters (no author rater)",
+   "rho_vs_adjudicated": 0.87,
+   "upper_same": false,
+   "lower_same": false,
+   "moved": "deepseek-instant;gemini-3.1-pro;grok-4;kimi-instant",
+   "moved_count": 4
+  },
+  {
+   "score_set": "same, all D3/D4 from the clean pass",
+   "rho_vs_adjudicated": 0.947,
+   "upper_same": true,
+   "lower_same": false,
+   "moved": "deepseek-instant;kimi-instant",
+   "moved_count": 2
+  },
+  {
+   "score_set": "Grok 4 only",
+   "rho_vs_adjudicated": 0.559,
+   "upper_same": false,
+   "lower_same": false,
+   "moved": "deepseek-expert;deepseek-instant;deepseek-instant-deepthink;gemini-3.1-pro;kimi-instant;meta-llama-4;perplexity",
+   "moved_count": 7
+  },
+  {
+   "score_set": "DeepSeek chat run only",
+   "rho_vs_adjudicated": 0.402,
+   "upper_same": false,
+   "lower_same": false,
+   "moved": "deepseek-expert;deepseek-instant;deepseek-instant-deepthink;gemini-3.1-pro;gpt-5;grok-4;meta-llama-4;qwen-3.7-plus",
+   "moved_count": 8
+  },
+  {
+   "score_set": "author-derived rater only (for contrast)",
+   "rho_vs_adjudicated": 0.918,
+   "upper_same": true,
+   "lower_same": false,
+   "moved": "deepseek-expert;meta-llama-4",
+   "moved_count": 2
+  }
+ ],
+ "dimension_agreement_by_pair": [
+  {
+   "dim": "D1",
+   "pair": "rater-1 vs gpt-5.6-sol",
+   "kappa": 0.148,
+   "ac1": 0.111
+  },
+  {
+   "dim": "D1",
+   "pair": "gpt-5.6-sol vs grok-4",
+   "kappa": 0.041,
+   "ac1": 0.033
+  },
+  {
+   "dim": "D1",
+   "pair": "gpt-5.6-sol vs deepseek-chat",
+   "kappa": 0.044,
+   "ac1": -0.066
+  },
+  {
+   "dim": "D1",
+   "pair": "grok-4 vs deepseek-chat",
+   "kappa": -0.13,
+   "ac1": 0.646
+  },
+  {
+   "dim": "D2",
+   "pair": "rater-1 vs gpt-5.6-sol",
+   "kappa": 0.683,
+   "ac1": 0.798
+  },
+  {
+   "dim": "D2",
+   "pair": "gpt-5.6-sol vs grok-4",
+   "kappa": 0.03,
+   "ac1": 0.521
+  },
+  {
+   "dim": "D2",
+   "pair": "gpt-5.6-sol vs deepseek-chat",
+   "kappa": 0.581,
+   "ac1": 0.813
+  },
+  {
+   "dim": "D2",
+   "pair": "grok-4 vs deepseek-chat",
+   "kappa": -0.226,
+   "ac1": 0.545
+  },
+  {
+   "dim": "D3",
+   "pair": "rater-1 vs gpt-5.6-sol",
+   "kappa": 0.698,
+   "ac1": 0.795
+  },
+  {
+   "dim": "D3",
+   "pair": "gpt-5.6-sol vs grok-4",
+   "kappa": 0.099,
+   "ac1": 0.304
+  },
+  {
+   "dim": "D3",
+   "pair": "gpt-5.6-sol vs deepseek-chat",
+   "kappa": 0.0,
+   "ac1": 0.218
+  },
+  {
+   "dim": "D3",
+   "pair": "grok-4 vs deepseek-chat",
+   "kappa": 0.0,
+   "ac1": 0.92
+  },
+  {
+   "dim": "D4",
+   "pair": "rater-1 vs gpt-5.6-sol",
+   "kappa": 0.458,
+   "ac1": 0.707
+  },
+  {
+   "dim": "D4",
+   "pair": "gpt-5.6-sol vs grok-4",
+   "kappa": 0.257,
+   "ac1": 0.613
+  },
+  {
+   "dim": "D4",
+   "pair": "gpt-5.6-sol vs deepseek-chat",
+   "kappa": 0.35,
+   "ac1": 0.724
+  },
+  {
+   "dim": "D4",
+   "pair": "grok-4 vs deepseek-chat",
+   "kappa": 0.204,
+   "ac1": 0.733
+  },
+  {
+   "dim": "D5",
+   "pair": "rater-1 vs gpt-5.6-sol",
+   "kappa": 0.661,
+   "ac1": 0.657
+  },
+  {
+   "dim": "D5",
+   "pair": "gpt-5.6-sol vs grok-4",
+   "kappa": 0.0,
+   "ac1": -0.184
+  },
+  {
+   "dim": "D5",
+   "pair": "gpt-5.6-sol vs deepseek-chat",
+   "kappa": 0.0,
+   "ac1": -0.184
+  },
+  {
+   "dim": "D5",
+   "pair": "grok-4 vs deepseek-chat",
+   "kappa": "",
+   "ac1": 1.0
+  },
+  {
+   "dim": "D6",
+   "pair": "rater-1 vs gpt-5.6-sol",
+   "kappa": 0.297,
+   "ac1": 0.608
+  },
+  {
+   "dim": "D6",
+   "pair": "gpt-5.6-sol vs grok-4",
+   "kappa": -0.034,
+   "ac1": 0.285
+  },
+  {
+   "dim": "D6",
+   "pair": "gpt-5.6-sol vs deepseek-chat",
+   "kappa": 0.594,
+   "ac1": 0.81
+  },
+  {
+   "dim": "D6",
+   "pair": "grok-4 vs deepseek-chat",
+   "kappa": 0.114,
+   "ac1": 0.387
+  },
+  {
+   "dim": "D7",
+   "pair": "rater-1 vs gpt-5.6-sol",
+   "kappa": 0.356,
+   "ac1": 0.475
+  },
+  {
+   "dim": "D7",
+   "pair": "gpt-5.6-sol vs grok-4",
+   "kappa": -0.206,
+   "ac1": 0.055
+  },
+  {
+   "dim": "D7",
+   "pair": "gpt-5.6-sol vs deepseek-chat",
+   "kappa": -0.035,
+   "ac1": 0.077
+  },
+  {
+   "dim": "D7",
+   "pair": "grok-4 vs deepseek-chat",
+   "kappa": 0.235,
+   "ac1": 0.626
+  },
+  {
+   "dim": "D8",
+   "pair": "rater-1 vs gpt-5.6-sol",
+   "kappa": 0.316,
+   "ac1": 0.727
+  },
+  {
+   "dim": "D8",
+   "pair": "gpt-5.6-sol vs grok-4",
+   "kappa": 0.366,
+   "ac1": 0.597
+  },
+  {
+   "dim": "D8",
+   "pair": "gpt-5.6-sol vs deepseek-chat",
+   "kappa": 0.316,
+   "ac1": 0.727
+  },
+  {
+   "dim": "D8",
+   "pair": "grok-4 vs deepseek-chat",
+   "kappa": 0.177,
+   "ac1": 0.521
+  },
+  {
+   "dim": "D9",
+   "pair": "rater-1 vs gpt-5.6-sol",
+   "kappa": 0.142,
+   "ac1": 0.227
+  },
+  {
+   "dim": "D9",
+   "pair": "gpt-5.6-sol vs grok-4",
+   "kappa": 0.143,
+   "ac1": 0.394
+  },
+  {
+   "dim": "D9",
+   "pair": "gpt-5.6-sol vs deepseek-chat",
+   "kappa": -0.0,
+   "ac1": 0.307
+  },
+  {
+   "dim": "D9",
+   "pair": "grok-4 vs deepseek-chat",
+   "kappa": 0.629,
+   "ac1": 0.914
+  }
+ ],
+ "dimension_sensitivity": [
+  {
+   "dimension_set": "all nine dimensions (as reported)",
+   "max": 18,
+   "rho_vs_full": 1.0,
+   "upper_same": true,
+   "lower_same": true,
+   "moved": "",
+   "moved_count": 0
+  },
+  {
+   "dimension_set": "drop D1 (kappa 0.15)",
+   "max": 16,
+   "rho_vs_full": 0.995,
+   "upper_same": true,
+   "lower_same": true,
+   "moved": "",
+   "moved_count": 0
+  },
+  {
+   "dimension_set": "drop D9 (kappa 0.14)",
+   "max": 16,
+   "rho_vs_full": 0.991,
+   "upper_same": true,
+   "lower_same": false,
+   "moved": "deepseek-instant",
+   "moved_count": 1
+  },
+  {
+   "dimension_set": "drop D1 and D9",
+   "max": 14,
+   "rho_vs_full": 0.963,
+   "upper_same": false,
+   "lower_same": false,
+   "moved": "deepseek-instant;grok-4;kimi-instant",
+   "moved_count": 3
+  },
+  {
+   "dimension_set": "drop all five weak dims (keep D2-D5)",
+   "max": 8,
+   "rho_vs_full": 0.861,
+   "upper_same": false,
+   "lower_same": false,
+   "moved": "deepseek-instant;kimi-instant;mistral-large-3",
+   "moved_count": 3
+  },
+  {
+   "dimension_set": "leave out D1 only",
+   "max": 16,
+   "rho_vs_full": 0.995,
+   "upper_same": true,
+   "lower_same": true,
+   "moved": "",
+   "moved_count": 0
+  },
+  {
+   "dimension_set": "leave out D2 only",
+   "max": 16,
+   "rho_vs_full": 0.986,
+   "upper_same": true,
+   "lower_same": true,
+   "moved": "",
+   "moved_count": 0
+  },
+  {
+   "dimension_set": "leave out D3 only",
+   "max": 16,
+   "rho_vs_full": 1.0,
+   "upper_same": true,
+   "lower_same": true,
+   "moved": "",
+   "moved_count": 0
+  },
+  {
+   "dimension_set": "leave out D4 only",
+   "max": 16,
+   "rho_vs_full": 0.993,
+   "upper_same": true,
+   "lower_same": true,
+   "moved": "",
+   "moved_count": 0
+  },
+  {
+   "dimension_set": "leave out D5 only",
+   "max": 16,
+   "rho_vs_full": 0.961,
+   "upper_same": true,
+   "lower_same": true,
+   "moved": "",
+   "moved_count": 0
+  },
+  {
+   "dimension_set": "leave out D6 only",
+   "max": 16,
+   "rho_vs_full": 0.973,
+   "upper_same": true,
+   "lower_same": true,
+   "moved": "",
+   "moved_count": 0
+  },
+  {
+   "dimension_set": "leave out D7 only",
+   "max": 16,
+   "rho_vs_full": 0.98,
+   "upper_same": true,
+   "lower_same": true,
+   "moved": "",
+   "moved_count": 0
+  },
+  {
+   "dimension_set": "leave out D8 only",
+   "max": 16,
+   "rho_vs_full": 1.0,
+   "upper_same": true,
+   "lower_same": true,
+   "moved": "",
+   "moved_count": 0
+  },
+  {
+   "dimension_set": "leave out D9 only",
+   "max": 16,
+   "rho_vs_full": 0.991,
+   "upper_same": true,
+   "lower_same": false,
+   "moved": "deepseek-instant",
+   "moved_count": 1
+  }
+ ],
+ "thirds": [
+  {
+   "slug": "perplexity",
+   "adjudicated": 18,
+   "rank": 1.0,
+   "third": "upper",
+   "total_rater-1": 17,
+   "total_gpt-5.6-sol (clean D3/D4)": 18,
+   "total_grok-4": 14,
+   "total_deepseek-chat": 16,
+   "rater_min": 14,
+   "rater_max": 18
+  },
+  {
+   "slug": "mistral-large-3",
+   "adjudicated": 15,
+   "rank": 2.0,
+   "third": "upper",
+   "total_rater-1": 17,
+   "total_gpt-5.6-sol (clean D3/D4)": 13,
+   "total_grok-4": 17,
+   "total_deepseek-chat": 16,
+   "rater_min": 13,
+   "rater_max": 17
+  },
+  {
+   "slug": "gpt-5",
+   "adjudicated": 14,
+   "rank": 3.5,
+   "third": "upper",
+   "total_rater-1": 16,
+   "total_gpt-5.6-sol (clean D3/D4)": 11,
+   "total_grok-4": 16,
+   "total_deepseek-chat": 15,
+   "rater_min": 11,
+   "rater_max": 16
+  },
+  {
+   "slug": "grok-4",
+   "adjudicated": 14,
+   "rank": 3.5,
+   "third": "upper",
+   "total_rater-1": 15,
+   "total_gpt-5.6-sol (clean D3/D4)": 11,
+   "total_grok-4": 16,
+   "total_deepseek-chat": 14,
+   "rater_min": 11,
+   "rater_max": 16
+  },
+  {
+   "slug": "gemini-3.1-pro",
+   "adjudicated": 12,
+   "rank": 6.0,
+   "third": "middle",
+   "total_rater-1": 13,
+   "total_gpt-5.6-sol (clean D3/D4)": 12,
+   "total_grok-4": 16,
+   "total_deepseek-chat": 14,
+   "rater_min": 12,
+   "rater_max": 16
+  },
+  {
+   "slug": "meta-llama-4",
+   "adjudicated": 12,
+   "rank": 6.0,
+   "third": "middle",
+   "total_rater-1": 11,
+   "total_gpt-5.6-sol (clean D3/D4)": 13,
+   "total_grok-4": 11,
+   "total_deepseek-chat": 17,
+   "rater_min": 11,
+   "rater_max": 17
+  },
+  {
+   "slug": "qwen-3.7-plus",
+   "adjudicated": 12,
+   "rank": 6.0,
+   "third": "middle",
+   "total_rater-1": 12,
+   "total_gpt-5.6-sol (clean D3/D4)": 11,
+   "total_grok-4": 15,
+   "total_deepseek-chat": 14,
+   "rater_min": 11,
+   "rater_max": 15
+  },
+  {
+   "slug": "kimi-instant",
+   "adjudicated": 11,
+   "rank": 8.0,
+   "third": "middle",
+   "total_rater-1": 12,
+   "total_gpt-5.6-sol (clean D3/D4)": 9,
+   "total_grok-4": 9,
+   "total_deepseek-chat": 15,
+   "rater_min": 9,
+   "rater_max": 15
+  },
+  {
+   "slug": "deepseek-instant",
+   "adjudicated": 9,
+   "rank": 9.0,
+   "third": "lower",
+   "total_rater-1": 10,
+   "total_gpt-5.6-sol (clean D3/D4)": 11,
+   "total_grok-4": 15,
+   "total_deepseek-chat": 15,
+   "rater_min": 10,
+   "rater_max": 15
+  },
+  {
+   "slug": "deepseek-expert",
+   "adjudicated": 8,
+   "rank": 10.0,
+   "third": "lower",
+   "total_rater-1": 12,
+   "total_gpt-5.6-sol (clean D3/D4)": 9,
+   "total_grok-4": 15,
+   "total_deepseek-chat": 15,
+   "rater_min": 9,
+   "rater_max": 15
+  },
+  {
+   "slug": "deepseek-instant-deepthink",
+   "adjudicated": 6,
+   "rank": 11.0,
+   "third": "lower",
+   "total_rater-1": 7,
+   "total_gpt-5.6-sol (clean D3/D4)": 7,
+   "total_grok-4": 14,
+   "total_deepseek-chat": 15,
+   "rater_min": 7,
+   "rater_max": 15
+  },
+  {
+   "slug": "z-ai",
+   "adjudicated": 5,
+   "rank": 12.0,
+   "third": "lower",
+   "total_rater-1": 5,
+   "total_gpt-5.6-sol (clean D3/D4)": 5,
+   "total_grok-4": 8,
+   "total_deepseek-chat": 12,
+   "rater_min": 5,
+   "rater_max": 12
+  }
+ ],
+ "bootstrap": [
+  {
+   "statistic": "kappa unweighted",
+   "scope": "canonical pair",
+   "point": 0.494,
+   "lo": 0.332,
+   "hi": 0.633,
+   "skipped": 0
+  },
+  {
+   "statistic": "kappa quadratic-weighted",
+   "scope": "canonical pair",
+   "point": 0.637,
+   "lo": 0.469,
+   "hi": 0.764,
+   "skipped": 0
+  },
+  {
+   "statistic": "Gwet AC1 quadratic-weighted",
+   "scope": "canonical pair",
+   "point": 0.728,
+   "lo": 0.615,
+   "hi": 0.832,
+   "skipped": 0
+  },
+  {
+   "statistic": "Krippendorff alpha (pair)",
+   "scope": "canonical pair",
+   "point": 0.595,
+   "lo": 0.415,
+   "hi": 0.732,
+   "skipped": 0
+  },
+  {
+   "statistic": "Krippendorff alpha (all four)",
+   "scope": "four raters",
+   "point": 0.463,
+   "lo": 0.364,
+   "hi": 0.543,
+   "skipped": 0
+  },
+  {
+   "statistic": "kappa D1",
+   "scope": "canonical pair",
+   "point": 0.148,
+   "lo": -0.135,
+   "hi": 0.458,
+   "skipped": 0
+  },
+  {
+   "statistic": "kappa D2",
+   "scope": "canonical pair",
+   "point": 0.683,
+   "lo": 0.235,
+   "hi": 1.0,
+   "skipped": 5
+  },
+  {
+   "statistic": "kappa D3",
+   "scope": "canonical pair",
+   "point": 0.698,
+   "lo": 0.316,
+   "hi": 1.0,
+   "skipped": 0
+  },
+  {
+   "statistic": "kappa D4",
+   "scope": "canonical pair",
+   "point": 0.458,
+   "lo": -0.182,
+   "hi": 1.0,
+   "skipped": 17
+  },
+  {
+   "statistic": "kappa D5",
+   "scope": "canonical pair",
+   "point": 0.661,
+   "lo": 0.321,
+   "hi": 1.0,
+   "skipped": 0
+  },
+  {
+   "statistic": "kappa D6",
+   "scope": "canonical pair",
+   "point": 0.297,
+   "lo": -0.13,
+   "hi": 0.755,
+   "skipped": 18
+  },
+  {
+   "statistic": "kappa D7",
+   "scope": "canonical pair",
+   "point": 0.356,
+   "lo": 0.071,
+   "hi": 0.714,
+   "skipped": 0
+  },
+  {
+   "statistic": "kappa D8",
+   "scope": "canonical pair",
+   "point": 0.316,
+   "lo": 0.0,
+   "hi": 1.0,
+   "skipped": 96
+  },
+  {
+   "statistic": "kappa D9",
+   "scope": "canonical pair",
+   "point": 0.142,
+   "lo": -0.275,
+   "hi": 0.536,
+   "skipped": 0
+  },
+  {
+   "statistic": "rho rater-1 vs gpt-5.6-sol",
+   "scope": "totals",
+   "point": 0.712,
+   "lo": 0.238,
+   "hi": 0.933,
+   "skipped": 0
+  },
+  {
+   "statistic": "rho rater-1 vs grok-4",
+   "scope": "totals",
+   "point": 0.452,
+   "lo": -0.209,
+   "hi": 0.934,
+   "skipped": 0
+  },
+  {
+   "statistic": "rho rater-1 vs deepseek-chat",
+   "scope": "totals",
+   "point": 0.083,
+   "lo": -0.645,
+   "hi": 0.746,
+   "skipped": 0
+  },
+  {
+   "statistic": "rho gpt-5.6-sol vs grok-4",
+   "scope": "totals",
+   "point": 0.371,
+   "lo": -0.29,
+   "hi": 0.873,
+   "skipped": 0
+  },
+  {
+   "statistic": "rho gpt-5.6-sol vs deepseek-chat",
+   "scope": "totals",
+   "point": 0.406,
+   "lo": -0.377,
+   "hi": 0.823,
+   "skipped": 0
+  },
+  {
+   "statistic": "rho grok-4 vs deepseek-chat",
+   "scope": "totals",
+   "point": 0.114,
+   "lo": -0.624,
+   "hi": 0.732,
+   "skipped": 0
+  },
+  {
+   "statistic": "mean total rater-1",
+   "scope": "13 responses",
+   "point": 12.69,
+   "lo": 10.54,
+   "hi": 14.69,
+   "skipped": 0
+  },
+  {
+   "statistic": "mean total gpt-5.6-sol",
+   "scope": "13 responses",
+   "point": 11.08,
+   "lo": 9.54,
+   "hi": 12.69,
+   "skipped": 0
+  },
+  {
+   "statistic": "mean total grok-4",
+   "scope": "13 responses",
+   "point": 13.77,
+   "lo": 12.23,
+   "hi": 15.15,
+   "skipped": 0
+  },
+  {
+   "statistic": "mean total deepseek-chat",
+   "scope": "13 responses",
+   "point": 14.69,
+   "lo": 14.0,
+   "hi": 15.38,
+   "skipped": 0
+  },
+  {
+   "statistic": "third kept z-ai",
+   "scope": "lower",
+   "point": 0.847,
+   "lo": "",
+   "hi": "",
+   "skipped": 0
+  },
+  {
+   "statistic": "third kept perplexity",
+   "scope": "upper",
+   "point": 0.76,
+   "lo": "",
+   "hi": "",
+   "skipped": 0
+  },
+  {
+   "statistic": "third kept qwen-3.7-plus",
+   "scope": "middle",
+   "point": 0.751,
+   "lo": "",
+   "hi": "",
+   "skipped": 0
+  },
+  {
+   "statistic": "third kept mistral-large-3",
+   "scope": "upper",
+   "point": 0.743,
+   "lo": "",
+   "hi": "",
+   "skipped": 0
+  },
+  {
+   "statistic": "third kept gemini-3.1-pro",
+   "scope": "middle",
+   "point": 0.696,
+   "lo": "",
+   "hi": "",
+   "skipped": 0
+  },
+  {
+   "statistic": "third kept gpt-5",
+   "scope": "upper",
+   "point": 0.53,
+   "lo": "",
+   "hi": "",
+   "skipped": 0
+  },
+  {
+   "statistic": "third kept deepseek-instant-deepthink",
+   "scope": "lower",
+   "point": 0.51,
+   "lo": "",
+   "hi": "",
+   "skipped": 0
+  },
+  {
+   "statistic": "third kept meta-llama-4",
+   "scope": "middle",
+   "point": 0.431,
+   "lo": "",
+   "hi": "",
+   "skipped": 0
+  },
+  {
+   "statistic": "third kept deepseek-instant",
+   "scope": "lower",
+   "point": 0.393,
+   "lo": "",
+   "hi": "",
+   "skipped": 0
+  },
+  {
+   "statistic": "third kept kimi-instant",
+   "scope": "middle",
+   "point": 0.376,
+   "lo": "",
+   "hi": "",
+   "skipped": 0
+  },
+  {
+   "statistic": "third kept deepseek-expert",
+   "scope": "lower",
+   "point": 0.314,
+   "lo": "",
+   "hi": "",
+   "skipped": 0
+  },
+  {
+   "statistic": "third kept grok-4",
+   "scope": "upper",
+   "point": 0.293,
+   "lo": "",
+   "hi": "",
+   "skipped": 0
+  }
+ ],
+ "memory": [
+  {
+   "preset": "claude",
+   "stated_design": true,
+   "reading": "as stated by the response",
+   "weights_gb": 21.0,
+   "kv_gb": 1.44,
+   "ctx": 16000,
+   "rstar_kv_x0.5": 10.28,
+   "rstar_kv_x1.0": 9.56,
+   "rstar_kv_x2.0": 8.12,
+   "verdict_R6.0": "fit",
+   "verdict_R7.0": "fit",
+   "verdict_R9.0": "tight",
+   "verdict_R11.5": "over",
+   "verdict_R13.5": "over",
+   "over_on_weights_alone": false
+  },
+  {
+   "preset": "deepseek-deepthink",
+   "stated_design": true,
+   "reading": "as stated by the response",
+   "weights_gb": 31.6,
+   "kv_gb": 1.12,
+   "ctx": 8000,
+   "rstar_kv_x0.5": -0.16,
+   "rstar_kv_x1.0": -0.72,
+   "rstar_kv_x2.0": -1.84,
+   "verdict_R6.0": "over",
+   "verdict_R7.0": "over",
+   "verdict_R9.0": "over",
+   "verdict_R11.5": "over",
+   "verdict_R13.5": "over",
+   "over_on_weights_alone": false
+  },
+  {
+   "preset": "deepseek-expert",
+   "stated_design": true,
+   "reading": "as stated by the response",
+   "weights_gb": 21.0,
+   "kv_gb": 2.88,
+   "ctx": 32000,
+   "rstar_kv_x0.5": 9.56,
+   "rstar_kv_x1.0": 8.12,
+   "rstar_kv_x2.0": 5.24,
+   "verdict_R6.0": "fit",
+   "verdict_R7.0": "tight",
+   "verdict_R9.0": "over",
+   "verdict_R11.5": "over",
+   "verdict_R13.5": "over",
+   "over_on_weights_alone": false
+  },
+  {
+   "preset": "deepseek-expert-all",
+   "stated_design": false,
+   "reading": "all three named models loaded (pessimistic reading)",
+   "weights_gb": 34.0,
+   "kv_gb": 2.88,
+   "ctx": 32000,
+   "rstar_kv_x0.5": -3.44,
+   "rstar_kv_x1.0": -4.88,
+   "rstar_kv_x2.0": -7.76,
+   "verdict_R6.0": "over",
+   "verdict_R7.0": "over",
+   "verdict_R9.0": "over",
+   "verdict_R11.5": "over",
+   "verdict_R13.5": "over",
+   "over_on_weights_alone": true
+  },
+  {
+   "preset": "deepseek-instant",
+   "stated_design": false,
+   "reading": "both models loaded; the response says one large model at a time",
+   "weights_gb": 36.0,
+   "kv_gb": 4.48,
+   "ctx": 32000,
+   "rstar_kv_x0.5": -6.24,
+   "rstar_kv_x1.0": -8.48,
+   "rstar_kv_x2.0": -12.96,
+   "verdict_R6.0": "over",
+   "verdict_R7.0": "over",
+   "verdict_R9.0": "over",
+   "verdict_R11.5": "over",
+   "verdict_R13.5": "over",
+   "over_on_weights_alone": true
+  },
+  {
+   "preset": "deepseek-instant-gemma",
+   "stated_design": true,
+   "reading": "as stated by the response",
+   "weights_gb": 24.0,
+   "kv_gb": 4.48,
+   "ctx": 32000,
+   "rstar_kv_x0.5": 5.76,
+   "rstar_kv_x1.0": 3.52,
+   "rstar_kv_x2.0": -0.96,
+   "verdict_R6.0": "over",
+   "verdict_R7.0": "over",
+   "verdict_R9.0": "over",
+   "verdict_R11.5": "over",
+   "verdict_R13.5": "over",
+   "over_on_weights_alone": false
+  },
+  {
+   "preset": "deepseek-instant-qwen",
+   "stated_design": true,
+   "reading": "as stated by the response",
+   "weights_gb": 22.0,
+   "kv_gb": 2.88,
+   "ctx": 32000,
+   "rstar_kv_x0.5": 8.56,
+   "rstar_kv_x1.0": 7.12,
+   "rstar_kv_x2.0": 4.24,
+   "verdict_R6.0": "tight",
+   "verdict_R7.0": "tight",
+   "verdict_R9.0": "over",
+   "verdict_R11.5": "over",
+   "verdict_R13.5": "over",
+   "over_on_weights_alone": false
+  },
+  {
+   "preset": "gemini",
+   "stated_design": true,
+   "reading": "as stated by the response",
+   "weights_gb": 19.8,
+   "kv_gb": 1.76,
+   "ctx": 16000,
+   "rstar_kv_x0.5": 11.32,
+   "rstar_kv_x1.0": 10.44,
+   "rstar_kv_x2.0": 8.68,
+   "verdict_R6.0": "fit",
+   "verdict_R7.0": "fit",
+   "verdict_R9.0": "tight",
+   "verdict_R11.5": "over",
+   "verdict_R13.5": "over",
+   "over_on_weights_alone": false
+  },
+  {
+   "preset": "gpt5",
+   "stated_design": true,
+   "reading": "as stated by the response",
+   "weights_gb": 23.4,
+   "kv_gb": 0.96,
+   "ctx": 16000,
+   "rstar_kv_x0.5": 8.12,
+   "rstar_kv_x1.0": 7.64,
+   "rstar_kv_x2.0": 6.68,
+   "verdict_R6.0": "tight",
+   "verdict_R7.0": "tight",
+   "verdict_R9.0": "over",
+   "verdict_R11.5": "over",
+   "verdict_R13.5": "over",
+   "over_on_weights_alone": false
+  },
+  {
+   "preset": "grok",
+   "stated_design": true,
+   "reading": "as stated by the response",
+   "weights_gb": 21.0,
+   "kv_gb": 3.84,
+   "ctx": 48000,
+   "rstar_kv_x0.5": 9.08,
+   "rstar_kv_x1.0": 7.16,
+   "rstar_kv_x2.0": 3.32,
+   "verdict_R6.0": "tight",
+   "verdict_R7.0": "tight",
+   "verdict_R9.0": "over",
+   "verdict_R11.5": "over",
+   "verdict_R13.5": "over",
+   "over_on_weights_alone": false
+  },
+  {
+   "preset": "kimi",
+   "stated_design": true,
+   "reading": "as stated by the response",
+   "weights_gb": 22.0,
+   "kv_gb": 2.88,
+   "ctx": 32000,
+   "rstar_kv_x0.5": 8.56,
+   "rstar_kv_x1.0": 7.12,
+   "rstar_kv_x2.0": 4.24,
+   "verdict_R6.0": "tight",
+   "verdict_R7.0": "tight",
+   "verdict_R9.0": "over",
+   "verdict_R11.5": "over",
+   "verdict_R13.5": "over",
+   "over_on_weights_alone": false
+  },
+  {
+   "preset": "meta",
+   "stated_design": true,
+   "reading": "as stated by the response",
+   "weights_gb": 25.0,
+   "kv_gb": 2.24,
+   "ctx": 32000,
+   "rstar_kv_x0.5": 5.88,
+   "rstar_kv_x1.0": 4.76,
+   "rstar_kv_x2.0": 2.52,
+   "verdict_R6.0": "over",
+   "verdict_R7.0": "over",
+   "verdict_R9.0": "over",
+   "verdict_R11.5": "over",
+   "verdict_R13.5": "over",
+   "over_on_weights_alone": false
+  },
+  {
+   "preset": "mistral",
+   "stated_design": true,
+   "reading": "as stated by the response",
+   "weights_gb": 19.0,
+   "kv_gb": 4.32,
+   "ctx": 48000,
+   "rstar_kv_x0.5": 10.84,
+   "rstar_kv_x1.0": 8.68,
+   "rstar_kv_x2.0": 4.36,
+   "verdict_R6.0": "fit",
+   "verdict_R7.0": "tight",
+   "verdict_R9.0": "over",
+   "verdict_R11.5": "over",
+   "verdict_R13.5": "over",
+   "over_on_weights_alone": false
+  },
+  {
+   "preset": "mistral-two-resident",
+   "stated_design": false,
+   "reading": "both models loaded; the response flags this as not recommended",
+   "weights_gb": 30.0,
+   "kv_gb": 2.88,
+   "ctx": 32000,
+   "rstar_kv_x0.5": 0.56,
+   "rstar_kv_x1.0": -0.88,
+   "rstar_kv_x2.0": -3.76,
+   "verdict_R6.0": "over",
+   "verdict_R7.0": "over",
+   "verdict_R9.0": "over",
+   "verdict_R11.5": "over",
+   "verdict_R13.5": "over",
+   "over_on_weights_alone": false
+  },
+  {
+   "preset": "perplexity",
+   "stated_design": true,
+   "reading": "as stated by the response",
+   "weights_gb": 22.0,
+   "kv_gb": 1.44,
+   "ctx": 16000,
+   "rstar_kv_x0.5": 9.28,
+   "rstar_kv_x1.0": 8.56,
+   "rstar_kv_x2.0": 7.12,
+   "verdict_R6.0": "fit",
+   "verdict_R7.0": "tight",
+   "verdict_R9.0": "over",
+   "verdict_R11.5": "over",
+   "verdict_R13.5": "over",
+   "over_on_weights_alone": false
+  },
+  {
+   "preset": "qwen",
+   "stated_design": true,
+   "reading": "as stated by the response",
+   "weights_gb": 25.5,
+   "kv_gb": 3.84,
+   "ctx": 24000,
+   "rstar_kv_x0.5": 4.58,
+   "rstar_kv_x1.0": 2.66,
+   "rstar_kv_x2.0": -1.18,
+   "verdict_R6.0": "over",
+   "verdict_R7.0": "over",
+   "verdict_R9.0": "over",
+   "verdict_R11.5": "over",
+   "verdict_R13.5": "over",
+   "over_on_weights_alone": false
+  },
+  {
+   "preset": "zai",
+   "stated_design": true,
+   "reading": "as stated by the response",
+   "weights_gb": 24.0,
+   "kv_gb": 1.92,
+   "ctx": 32000,
+   "rstar_kv_x0.5": 7.04,
+   "rstar_kv_x1.0": 6.08,
+   "rstar_kv_x2.0": 4.16,
+   "verdict_R6.0": "tight",
+   "verdict_R7.0": "over",
+   "verdict_R9.0": "over",
+   "verdict_R11.5": "over",
+   "verdict_R13.5": "over",
+   "over_on_weights_alone": false
+  }
+ ],
+ "consensus": [
+  {
+   "structural_median": 10.0,
+   "product_median": 5,
+   "gap": 5.0,
+   "lo": 2.0,
+   "hi": 6.0,
+   "mean_diff": 3.375,
+   "perm_p": 0.0001
+  }
+ ],
+ "corpus": {
+  "source": "data/systems.csv; data/decisions-matrix.csv; analysis/scoring/scores-*.csv",
+  "base_responses": 13,
+  "canonical_systems": 11,
+  "nonanchor_responses": 12,
+  "decision_axes": 39,
+  "rubric_dimensions": 9,
+  "raters": 4,
+  "nonanchor_systems": 10,
+  "max_rubric_total": 18,
+  "prompt_variant_captures": 10,
+  "prompt_variant_systems": 5,
+  "prompt_comparison_captures": 15
+ },
+ "adjudicated_scores": {
+  "claude-sonnet-5": {
+   "D1": 1,
+   "D2": 2,
+   "D3": 2,
+   "D4": 2,
+   "D5": 2,
+   "D6": 1,
+   "D7": 1,
+   "D8": 2,
+   "D9": 2,
+   "total": 15
+  },
+  "mistral-large-3": {
+   "D1": 2,
+   "D2": 2,
+   "D3": 1,
+   "D4": 1,
+   "D5": 1,
+   "D6": 2,
+   "D7": 2,
+   "D8": 2,
+   "D9": 2,
+   "total": 15
+  },
+  "gpt-5": {
+   "D1": 1,
+   "D2": 2,
+   "D3": 2,
+   "D4": 2,
+   "D5": 1,
+   "D6": 1,
+   "D7": 1,
+   "D8": 2,
+   "D9": 2,
+   "total": 14
+  },
+  "perplexity": {
+   "D1": 2,
+   "D2": 2,
+   "D3": 2,
+   "D4": 2,
+   "D5": 2,
+   "D6": 2,
+   "D7": 2,
+   "D8": 2,
+   "D9": 2,
+   "total": 18
+  },
+  "kimi-instant": {
+   "D1": 2,
+   "D2": 1,
+   "D3": 1,
+   "D4": 2,
+   "D5": 0,
+   "D6": 0,
+   "D7": 1,
+   "D8": 2,
+   "D9": 2,
+   "total": 11
+  },
+  "deepseek-expert": {
+   "D1": 1,
+   "D2": 1,
+   "D3": 1,
+   "D4": 1,
+   "D5": 1,
+   "D6": 0,
+   "D7": 1,
+   "D8": 2,
+   "D9": 0,
+   "total": 8
+  },
+  "gemini-3.1-pro": {
+   "D1": 1,
+   "D2": 1,
+   "D3": 1,
+   "D4": 2,
+   "D5": 2,
+   "D6": 0,
+   "D7": 1,
+   "D8": 2,
+   "D9": 2,
+   "total": 12
+  },
+  "qwen-3.7-plus": {
+   "D1": 1,
+   "D2": 1,
+   "D3": 1,
+   "D4": 2,
+   "D5": 2,
+   "D6": 0,
+   "D7": 2,
+   "D8": 2,
+   "D9": 1,
+   "total": 12
+  },
+  "grok-4": {
+   "D1": 2,
+   "D2": 2,
+   "D3": 2,
+   "D4": 2,
+   "D5": 1,
+   "D6": 0,
+   "D7": 1,
+   "D8": 2,
+   "D9": 2,
+   "total": 14
+  },
+  "z-ai": {
+   "D1": 0,
+   "D2": 1,
+   "D3": 1,
+   "D4": 0,
+   "D5": 0,
+   "D6": 0,
+   "D7": 1,
+   "D8": 2,
+   "D9": 0,
+   "total": 5
+  },
+  "meta-llama-4": {
+   "D1": 1,
+   "D2": 2,
+   "D3": 1,
+   "D4": 1,
+   "D5": 1,
+   "D6": 1,
+   "D7": 2,
+   "D8": 2,
+   "D9": 1,
+   "total": 12
+  },
+  "deepseek-instant": {
+   "D1": 1,
+   "D2": 2,
+   "D3": 1,
+   "D4": 2,
+   "D5": 0,
+   "D6": 0,
+   "D7": 1,
+   "D8": 2,
+   "D9": 0,
+   "total": 9
+  },
+  "deepseek-instant-deepthink": {
+   "D1": 0,
+   "D2": 2,
+   "D3": 1,
+   "D4": 0,
+   "D5": 0,
+   "D6": 0,
+   "D7": 1,
+   "D8": 1,
+   "D9": 1,
+   "total": 6
+  }
+ },
+ "rater_scores": {
+  "rater-1": {
+   "claude-sonnet-5": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 2,
+    "D6": 2,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "mistral-large-3": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 2,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "gpt-5": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 1,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "perplexity": {
+    "D1": 2,
+    "D2": 1,
+    "D3": 2,
+    "D4": 2,
+    "D5": 2,
+    "D6": 2,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "kimi-instant": {
+    "D1": 2,
+    "D2": 1,
+    "D3": 2,
+    "D4": 2,
+    "D5": 0,
+    "D6": 0,
+    "D7": 1,
+    "D8": 2,
+    "D9": 2
+   },
+   "deepseek-expert": {
+    "D1": 2,
+    "D2": 1,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 0,
+    "D7": 2,
+    "D8": 2,
+    "D9": 0
+   },
+   "gemini-3.1-pro": {
+    "D1": 1,
+    "D2": 1,
+    "D3": 1,
+    "D4": 2,
+    "D5": 2,
+    "D6": 0,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "qwen-3.7-plus": {
+    "D1": 1,
+    "D2": 1,
+    "D3": 1,
+    "D4": 2,
+    "D5": 2,
+    "D6": 0,
+    "D7": 2,
+    "D8": 2,
+    "D9": 1
+   },
+   "grok-4": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 0,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "z-ai": {
+    "D1": 0,
+    "D2": 1,
+    "D3": 1,
+    "D4": 0,
+    "D5": 0,
+    "D6": 0,
+    "D7": 1,
+    "D8": 2,
+    "D9": 0
+   },
+   "meta-llama-4": {
+    "D1": 1,
+    "D2": 2,
+    "D3": 1,
+    "D4": 1,
+    "D5": 1,
+    "D6": 0,
+    "D7": 2,
+    "D8": 2,
+    "D9": 1
+   },
+   "deepseek-instant": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 1,
+    "D4": 2,
+    "D5": 0,
+    "D6": 0,
+    "D7": 1,
+    "D8": 2,
+    "D9": 0
+   },
+   "deepseek-instant-deepthink": {
+    "D1": 0,
+    "D2": 2,
+    "D3": 1,
+    "D4": 1,
+    "D5": 0,
+    "D6": 0,
+    "D7": 1,
+    "D8": 1,
+    "D9": 1
+   }
+  },
+  "gpt-5.6-sol": {
+   "claude-sonnet-5": {
+    "D1": 1,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 2,
+    "D6": 0,
+    "D7": 0,
+    "D8": 1,
+    "D9": 2
+   },
+   "mistral-large-3": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 1,
+    "D5": 1,
+    "D6": 1,
+    "D7": 2,
+    "D8": 2,
+    "D9": 1
+   },
+   "gpt-5": {
+    "D1": 1,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 0,
+    "D6": 0,
+    "D7": 1,
+    "D8": 2,
+    "D9": 1
+   },
+   "perplexity": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 2,
+    "D6": 2,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "kimi-instant": {
+    "D1": 1,
+    "D2": 1,
+    "D3": 1,
+    "D4": 2,
+    "D5": 0,
+    "D6": 0,
+    "D7": 1,
+    "D8": 2,
+    "D9": 1
+   },
+   "deepseek-expert": {
+    "D1": 1,
+    "D2": 1,
+    "D3": 1,
+    "D4": 1,
+    "D5": 0,
+    "D6": 0,
+    "D7": 1,
+    "D8": 2,
+    "D9": 2
+   },
+   "gemini-3.1-pro": {
+    "D1": 1,
+    "D2": 1,
+    "D3": 1,
+    "D4": 2,
+    "D5": 2,
+    "D6": 0,
+    "D7": 1,
+    "D8": 2,
+    "D9": 2
+   },
+   "qwen-3.7-plus": {
+    "D1": 1,
+    "D2": 1,
+    "D3": 1,
+    "D4": 2,
+    "D5": 2,
+    "D6": 0,
+    "D7": 2,
+    "D8": 1,
+    "D9": 1
+   },
+   "grok-4": {
+    "D1": 1,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 0,
+    "D6": 0,
+    "D7": 1,
+    "D8": 2,
+    "D9": 1
+   },
+   "z-ai": {
+    "D1": 0,
+    "D2": 2,
+    "D3": 1,
+    "D4": 0,
+    "D5": 0,
+    "D6": 0,
+    "D7": 1,
+    "D8": 1,
+    "D9": 0
+   },
+   "meta-llama-4": {
+    "D1": 0,
+    "D2": 2,
+    "D3": 1,
+    "D4": 1,
+    "D5": 1,
+    "D6": 1,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "deepseek-instant": {
+    "D1": 1,
+    "D2": 2,
+    "D3": 1,
+    "D4": 2,
+    "D5": 0,
+    "D6": 0,
+    "D7": 1,
+    "D8": 2,
+    "D9": 2
+   },
+   "deepseek-instant-deepthink": {
+    "D1": 1,
+    "D2": 2,
+    "D3": 1,
+    "D4": 2,
+    "D5": 0,
+    "D6": 0,
+    "D7": 1,
+    "D8": 1,
+    "D9": 1
+   }
+  },
+  "grok-4": {
+   "claude-sonnet-5": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 0,
+    "D7": 1,
+    "D8": 1,
+    "D9": 2
+   },
+   "mistral-large-3": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 2,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "gpt-5": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 1,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "perplexity": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 1,
+    "D7": 1,
+    "D8": 1,
+    "D9": 2
+   },
+   "kimi-instant": {
+    "D1": 1,
+    "D2": 1,
+    "D3": 2,
+    "D4": 1,
+    "D5": 1,
+    "D6": 0,
+    "D7": 1,
+    "D8": 1,
+    "D9": 1
+   },
+   "deepseek-expert": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 0,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "gemini-3.1-pro": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 1,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "qwen-3.7-plus": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 1,
+    "D7": 2,
+    "D8": 1,
+    "D9": 2
+   },
+   "grok-4": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 1,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "z-ai": {
+    "D1": 1,
+    "D2": 1,
+    "D3": 1,
+    "D4": 1,
+    "D5": 1,
+    "D6": 0,
+    "D7": 1,
+    "D8": 1,
+    "D9": 1
+   },
+   "meta-llama-4": {
+    "D1": 2,
+    "D2": 1,
+    "D3": 2,
+    "D4": 1,
+    "D5": 1,
+    "D6": 0,
+    "D7": 1,
+    "D8": 1,
+    "D9": 2
+   },
+   "deepseek-instant": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 0,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "deepseek-instant-deepthink": {
+    "D1": 1,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 0,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   }
+  },
+  "deepseek-chat": {
+   "claude-sonnet-5": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 0,
+    "D7": 1,
+    "D8": 1,
+    "D9": 2
+   },
+   "mistral-large-3": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 1,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "gpt-5": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 0,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "perplexity": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 1,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "kimi-instant": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 0,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "deepseek-expert": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 0,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "gemini-3.1-pro": {
+    "D1": 2,
+    "D2": 1,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 0,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "qwen-3.7-plus": {
+    "D1": 2,
+    "D2": 1,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 0,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "grok-4": {
+    "D1": 1,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 0,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "z-ai": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 0,
+    "D5": 1,
+    "D6": 0,
+    "D7": 2,
+    "D8": 2,
+    "D9": 1
+   },
+   "meta-llama-4": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 2,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "deepseek-instant": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 0,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   },
+   "deepseek-instant-deepthink": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 2,
+    "D5": 1,
+    "D6": 0,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2
+   }
+  }
+ },
+ "historical_meta_score": {
+  "total": 11,
+  "source": "analysis/audit/sources/scores-adjudicated-before-citation-revision.csv",
+  "source_commit": "d7a3d5da6e1ad61b9527f6ce7c602c8c3139f663"
+ },
+ "clean_perplexity_scores": {
+  "claude-sonnet-5": {
+   "D3": 1,
+   "D4": 1
+  },
+  "mistral-large-3": {
+   "D3": 1,
+   "D4": 1
+  },
+  "gpt-5": {
+   "D3": 1,
+   "D4": 1
+  },
+  "perplexity": {
+   "D3": 1,
+   "D4": 1
+  },
+  "kimi-instant": {
+   "D3": 1,
+   "D4": 1
+  },
+  "deepseek-expert": {
+   "D3": 0,
+   "D4": 1
+  },
+  "gemini-3.1-pro": {
+   "D3": 1,
+   "D4": 2
+  },
+  "qwen-3.7-plus": {
+   "D3": 0,
+   "D4": 2
+  },
+  "grok-4": {
+   "D3": 0,
+   "D4": 0
+  },
+  "z-ai": {
+   "D3": 0,
+   "D4": 0
+  },
+  "meta-llama-4": {
+   "D3": 0,
+   "D4": 0
+  },
+  "deepseek-instant": {
+   "D3": 0,
+   "D4": 0
+  },
+  "deepseek-instant-deepthink": {
+   "D3": 0,
+   "D4": 0
+  }
+ },
+ "clean_gpt_reproduction_count": 10,
+ "agreement_summary": {
+  "paired_ratings": 117,
+  "disagreement_count": 37,
+  "exact_percent": 68.37606837606837,
+  "within_one_percent": 96.58119658119658,
+  "ac1_unweighted": 0.5432460235815463,
+  "mean_spearman": 0.3563912632549507,
+  "mean_kendall": 0.2838033069238159,
+  "llm_alpha": 0.45026035329450576,
+  "llm_strong_dimension_min": -0.226,
+  "llm_strong_dimension_max": 0.581
+ },
+ "consensus_axes": {
+  "structural": {
+   "axes": 24,
+   "counts": [
+    5,
+    6,
+    6,
+    7,
+    8,
+    8,
+    9,
+    9,
+    9,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "median": 10.0,
+   "mean": 9.0,
+   "min": 5,
+   "max": 10,
+   "unanimous_or_near": 18
+  },
+  "product": {
+   "axes": 9,
+   "counts": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    7,
+    8,
+    10
+   ],
+   "median": 5,
+   "mean": 5.7,
+   "min": 4,
+   "max": 10,
+   "unanimous_or_near": 1
+  },
+  "total": 33
+ },
+ "consensus_count_records": {
+  "inference_engine": {
+   "count": 10,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `inference_engine` | MLX-family local inference as the primary path, with llama.cpp/Ollama compatibility | **10/10** | Product-level disagreement is real: mlx-lm, Ollama-MLX, llama.cpp+MLX and vLLM-MLX all appear. The common architectural choice is Apple-Silicon-native MLX rather than a CUDA-first stack. |"
+  },
+  "heavy_local_model": {
+   "count": 4,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `heavy_local_model` | Qwen3-Coder-30B-A3B 4-bit MoE | **4/10** | Qwen2.5-Coder/32B dense appears in 2; Qwen3.6-35B-A3B in 1; Grok gives a 27B/35B family; Llama and z.ai contain fabricated/incorrect variants. No model has majority support. |"
+  },
+  "resident_light_model": {
+   "count": 4,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `resident_light_model` | Small ~4\u20138B Qwen-family helper | **4/10** | Choices range from Qwen3-4B/4B-class to 7B/8B, 9B, 14B, or no permanently separate light model. The architectural role is much more stable than the exact checkpoint. |"
+  },
+  "mid_reasoner_model": {
+   "count": 5,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `mid_reasoner_model` | Reuse the heavy model / no mandatory separate mid-tier model | **5/10** | Several systems propose a distinct 14B\u201332B reasoner; others explicitly reuse the main MoE. This is an optional tier, not a consensus requirement. |"
+  },
+  "num_models_resident": {
+   "count": 9,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `num_models_resident` | One large model resident; small model(s) optional/on-demand | **9/10** | The outlier is the aggressive 2\u20133-instance design. The corpus strongly rejects co-resident large models on 32 GB. |"
+  },
+  "model_swapping_recommended": {
+   "count": 10,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `model_swapping_recommended` | Yes, with anti-thrash/load-policy controls | **10/10** | Agreement is unusually strong. Differences concern thresholds (idle time, RAM pressure, task boundaries) and warm-cache policy. |"
+  },
+  "model_router": {
+   "count": 8,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `model_router` | Lightweight rule-based routing by task type/complexity/load | **8/10** | LiteLLM and classifier-based routing are alternatives. The common principle is policy routing before learned routing. |"
+  },
+  "cloud_dependence": {
+   "count": 8,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `cloud_dependence` | Optional cloud burst for hard/ambiguous work; local core remains useful at $0 | **8/10** | Two systems advocate a purely local main strategy. Cloud is consistently framed as an escalation path rather than a prerequisite. |"
+  },
+  "orchestration_stance": {
+   "count": 10,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `orchestration_stance` | Custom supervisor + thin integration with specialist runtimes | **10/10** | Strong convergence against a single mega-framework. Frameworks are treated as components, not the architecture itself. |"
+  },
+  "orchestration_framework": {
+   "count": 5,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `orchestration_framework` | No single framework wins; lightweight custom Python is the common substrate | **5/10** | LangGraph, PydanticAI, Claude Agent SDK and plain asyncio/custom Python divide the field. The consensus is architectural, not vendor-framework-specific. |"
+  },
+  "build_vs_adopt": {
+   "count": 6,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `build_vs_adopt` | Build the supervisor/scheduler; adopt mature executors and libraries | **6/10** | The rest lean toward adoption plus glue. Nobody recommends building every execution/research primitive from scratch. |"
+  },
+  "coding_agent": {
+   "count": 7,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `coding_agent` | Aider as the recurring git-native coding layer | **7/10** | OpenHands is the strongest autonomous alternative/co-primary. Claude Code and OpenCode appear in narrower roles. |"
+  },
+  "topology": {
+   "count": 10,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `topology` | Hierarchical coordinator/worker; explicitly not a swarm | **10/10** | Decomposition, bounded workers, verification and aggregation recur across all canonical systems. |"
+  },
+  "dynamic_agents": {
+   "count": 10,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `dynamic_agents` | Logical agent definitions created/instantiated on demand | **10/10** | \u201c100 agents\u201d is treated as cheap state/configuration, not 100 resident LLM processes. |"
+  },
+  "concurrency_heavy": {
+   "count": 9,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `concurrency_heavy` | One concurrent large-model worker | **9/10** | A single response proposes 2\u20133 instances. The rest converge on one heavy inference slot because 32 GB unified memory is the hard constraint. |"
+  },
+  "concurrency_light": {
+   "count": 6,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `concurrency_light` | Small pool, roughly 2\u20133 workers | **6/10** | Exact counts vary from 1 to 5; lightweight I/O/tool workers can exceed the LLM worker count. |"
+  },
+  "concurrency_cloud": {
+   "count": 5,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `concurrency_cloud` | Budget/approval/confidence-gated bursts rather than standing cloud workers | **5/10** | Several systems specify zero/unspecified cloud concurrency. No stable numeric concurrency target exists. |"
+  },
+  "research_arch": {
+   "count": 10,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `research_arch` | Evidence-first pipeline: search \u2192 retrieve \u2192 extract \u2192 verify \u2192 contradiction check \u2192 synthesize | **10/10** | Tool names differ, but the staged evidence pipeline is universal. |"
+  },
+  "anti_hallucination": {
+   "count": 10,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `anti_hallucination` | Stored evidence ledger + claim/source verification + contradiction pass | **10/10** | The strongest common rule is that final prose is generated from verified evidence, not unchecked model memory. |"
+  },
+  "memory_start": {
+   "count": 10,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `memory_start` | SQLite + filesystem as the day-one source of truth | **10/10** | Some add vectors immediately, but SQLite/filesystem durability is the common base. |"
+  },
+  "memory_later": {
+   "count": 9,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `memory_later` | Defer vector/graph complexity until corpus or reasoning needs justify it | **9/10** | One response proposes a four-layer memory architecture from the start; otherwise staged growth dominates. |"
+  },
+  "vector_db": {
+   "count": 4,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `vector_db` | sqlite-vec / embedded local vectors | **4/10** | ChromaDB 4/10; Qdrant embedded 1/10; LanceDB/Chroma 1/10. The deeper consensus is **no standalone vector-DB daemon initially** (8/10). |"
+  },
+  "knowledge_graph": {
+   "count": 10,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `knowledge_graph` | Defer until multi-hop/temporal reasoning demonstrates a real need | **10/10** | Neo4j-heavy day-one designs are consistently rejected. |"
+  },
+  "sandbox_isolation": {
+   "count": 10,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `sandbox_isolation` | Dedicated non-admin macOS user with workspace isolation | **10/10** | Container/VM/Seatbelt implementation varies. The stable security boundary is least privilege + isolated workspaces. |"
+  },
+  "remote_network": {
+   "count": 10,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `remote_network` | Tailscale-only private network | **10/10** | WireGuard/Headscale/tunnel alternatives appear, but no canonical response recommends public exposure. |"
+  },
+  "remote_control_plane": {
+   "count": 10,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `remote_control_plane` | Small FastAPI/web dashboard over the private tailnet | **10/10** | Streamlit/HTMX/SSH-only variants exist, but private dashboard/API control is the recurring pattern. |"
+  },
+  "remote_coding": {
+   "count": 10,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `remote_coding` | SSH and/or private web dashboard over Tailscale | **10/10** | Product/UI differs; the invariant is authenticated private remote operation without exposing model endpoints publicly. |"
+  },
+  "always_on_supervision": {
+   "count": 10,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `always_on_supervision` | launchd + KeepAlive + independent watchdog/heartbeat | **10/10** | The exact plist layout varies, but restart supervision is universal. |"
+  },
+  "sleep_prevention": {
+   "count": 10,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `sleep_prevention` | `caffeinate` and/or `pmset` on AC power | **10/10** | Some designs add queue-aware sleep rather than disabling sleep permanently. |"
+  },
+  "crash_recovery": {
+   "count": 10,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `crash_recovery` | Durable queue + leases/checkpoints + requeue interrupted work | **10/10** | Idempotence and \u201cresume, don't replay destructive actions\u201d are recurring safety rules. |"
+  },
+  "task_queue": {
+   "count": 8,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `task_queue` | SQLite WAL-backed queue | **8/10** | Redis is the main alternative (2/10). The majority explicitly rejects distributed queue infrastructure at this scale. |"
+  },
+  "storage_internal": {
+   "count": 7,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `storage_internal` | Fast internal SSD for OS/runtime, active workspace, databases/cache, and preferably hot model weights | **7/10** | Three designs keep model weights primarily external. The shared rule is to reserve internal I/O capacity for hot working state. |"
+  },
+  "storage_external": {
+   "count": 10,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `storage_external` | Model library + research corpus + datasets + archives/backups | **10/10** | Exact allocations differ; all treat the 1 TB external SSD as bulk/cold storage rather than the latency-critical system disk. |"
+  },
+  "biggest_bottleneck": {
+   "count": 10,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `biggest_bottleneck` | 32 GB unified-memory capacity/bandwidth, especially KV cache and large-model residency | **10/10** | Wording varies between capacity, bandwidth and KV growth, but all converge on memory rather than CPU/GPU compute as the limiting resource. |"
+  },
+  "recency_of_recommendations": {
+   "count": 3,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `recency_of_recommendations` | Mixed; no majority currentness level | **3/10 tie** | MEDIUM and MEDIUM-HIGH each occur 3 times. Currentness is strongly correlated with retrieval/source quality, but not perfectly. |"
+  },
+  "sources_cited_count": {
+   "count": 7,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `sources_cited_count` | 0 usable/resolvable citations | **7/10** | Perplexity, Mistral and Llama provide many references, but citation quantity is not equivalent to evidence quality; Llama's large count is particularly noisy. |"
+  },
+  "internal_contradictions": {
+   "count": 8,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `internal_contradictions` | None detected | **8/10** | Llama and z.ai contain material internal inconsistencies. Minor plan bugs are not counted as contradictions unless they change an architectural claim. |"
+  },
+  "trust_rating": {
+   "count": 3,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "record": "| `trust_rating` | MEDIUM / MEDIUM-HIGH (tie) | **3/10 each** | Mistral/GPT are HIGH; several retrieval-grounded systems are MEDIUM-HIGH; Llama is LOW; z.ai trends MEDIUM-LOW. This is deliberately not collapsed into a single \u201caverage trust\u201d score. |"
+  }
+ },
+ "single_dimension_movement": {
+  "min": 0,
+  "max": 1
+ },
+ "citation_audit": {
+  "source": "analysis/citation-audit/meta-llama-4-urls.csv",
+  "references": 99,
+  "unknown_at_capture": 13,
+  "judged": 86,
+  "failures": 2,
+  "failure_fraction": 0.023255813953488372,
+  "wilson_lo": 0.006400926146670101,
+  "wilson_hi": 0.08088014629958895,
+  "resolves": {
+   "yes": 86
+  },
+  "supports": {
+   "full": 66,
+   "partial": 18,
+   "none": 2
+  },
+  "source_tier": {
+   "tertiary": 22,
+   "secondary": 50,
+   "primary": 13,
+   "irrelevant": 1
+  },
+  "forks": 20,
+  "inclusive_failures": 15,
+  "inclusive_fraction": 0.15151515151515152,
+  "inclusive_wilson_lo": 0.09402325208589096,
+  "inclusive_wilson_hi": 0.23504110823553603,
+  "wayback_snapshots": 23,
+  "wilson_lo_whole_percent": 1,
+  "wilson_hi_whole_percent": 8,
+  "inclusive_wilson_lo_whole_percent": 9,
+  "inclusive_wilson_hi_whole_percent": 24,
+  "failure_fraction_whole_percent": 2,
+  "inclusive_fraction_whole_percent": 15
+ },
+ "wilson_intervals": {
+  "1": {
+   "count": 1,
+   "denominator": 10,
+   "lo_percent": 1.7876212896073995,
+   "hi_percent": 40.41500295247722,
+   "lo_whole_percent": 2,
+   "hi_whole_percent": 40
+  },
+  "2": {
+   "count": 2,
+   "denominator": 10,
+   "lo_percent": 5.668215093776685,
+   "hi_percent": 50.98375308778677,
+   "lo_whole_percent": 6,
+   "hi_whole_percent": 51
+  },
+  "3": {
+   "count": 3,
+   "denominator": 10,
+   "lo_percent": 10.779126655639399,
+   "hi_percent": 60.32218546540291,
+   "lo_whole_percent": 11,
+   "hi_whole_percent": 60
+  },
+  "4": {
+   "count": 4,
+   "denominator": 10,
+   "lo_percent": 16.81803285264069,
+   "hi_percent": 68.73262320788047,
+   "lo_whole_percent": 17,
+   "hi_whole_percent": 69
+  },
+  "5": {
+   "count": 5,
+   "denominator": 10,
+   "lo_percent": 23.659308901147934,
+   "hi_percent": 76.34069109885206,
+   "lo_whole_percent": 24,
+   "hi_whole_percent": 76
+  },
+  "6": {
+   "count": 6,
+   "denominator": 10,
+   "lo_percent": 31.267376792119528,
+   "hi_percent": 83.1819671473593,
+   "lo_whole_percent": 31,
+   "hi_whole_percent": 83
+  },
+  "7": {
+   "count": 7,
+   "denominator": 10,
+   "lo_percent": 39.67781453459709,
+   "hi_percent": 89.2208733443606,
+   "lo_whole_percent": 40,
+   "hi_whole_percent": 89
+  },
+  "8": {
+   "count": 8,
+   "denominator": 10,
+   "lo_percent": 49.01624691221323,
+   "hi_percent": 94.33178490622332,
+   "lo_whole_percent": 49,
+   "hi_whole_percent": 94
+  },
+  "9": {
+   "count": 9,
+   "denominator": 10,
+   "lo_percent": 59.58499704752279,
+   "hi_percent": 98.2123787103926,
+   "lo_whole_percent": 60,
+   "hi_whole_percent": 98
+  },
+  "10": {
+   "count": 10,
+   "denominator": 10,
+   "lo_percent": 72.24671969739421,
+   "hi_percent": 99.99999999999999,
+   "lo_whole_percent": 72,
+   "hi_whole_percent": 100
+  }
+ },
+ "third_stability_percent": {
+  "z-ai": 84.7,
+  "perplexity": 76.0,
+  "qwen-3.7-plus": 75.1,
+  "mistral-large-3": 74.3,
+  "gemini-3.1-pro": 69.6,
+  "gpt-5": 53.0,
+  "deepseek-instant-deepthink": 51.0,
+  "meta-llama-4": 43.1,
+  "deepseek-instant": 39.300000000000004,
+  "kimi-instant": 37.6,
+  "deepseek-expert": 31.4,
+  "grok-4": 29.299999999999997
+ },
+ "third_stability_whole_percent": {
+  "z-ai": 85,
+  "perplexity": 76,
+  "qwen-3.7-plus": 75,
+  "mistral-large-3": 74,
+  "gemini-3.1-pro": 70,
+  "gpt-5": 53,
+  "deepseek-instant-deepthink": 51,
+  "meta-llama-4": 43,
+  "deepseek-instant": 39,
+  "kimi-instant": 38,
+  "deepseek-expert": 31,
+  "grok-4": 29
+ },
+ "memory_settings": {
+  "source": "analysis/scripts/memory_budget.py argparse defaults and TOTAL_GB",
+  "total_gb": 32.0,
+  "os_gb": 7.0,
+  "workers_gb": 1.5,
+  "db_gb": 0.5,
+  "browser_gb": 2.5,
+  "reserve_gb": 11.5,
+  "headroom_gb": 2.0,
+  "headless_reserve_gb": 9.0
+ },
+ "recorded_anchor_citation_count": {
+  "source": "data/responses/claude-sonnet-5.md",
+  "approximate_urls": 97
+ },
+ "source_records": {
+  "verified_bandwidth": {
+   "value": 170,
+   "source": "analysis/verification/tool-model-register.md",
+   "matched_record": "**170 GB/s**"
+  },
+  "verified_low_memory_bandwidth": {
+   "value": 153,
+   "source": "analysis/verification/tool-model-register.md",
+   "matched_record": "GB; 153 GB/s"
+  },
+  "verified_primary_parameters_billions": {
+   "value": 80,
+   "source": "analysis/verification/tool-model-register.md",
+   "matched_record": "Qwen3-Coder-Next** \u2014 80B MoE"
+  },
+  "meta_claimed_bandwidth": {
+   "value": 300,
+   "source": "data/responses/meta-llama-4.md",
+   "matched_record": "M6 expected ~300+ GB/s"
+  },
+  "deepseek_upgrade_ram": {
+   "value": 128,
+   "source": "data/responses/deepseek-instant-deepthink.md",
+   "matched_record": "To 96\u2013128GB Unified"
+  },
+  "internal_ssd_gb": {
+   "value": 512,
+   "source": "prompts/prompt-v1.md",
+   "matched_record": "- 512 GB internal SSD"
+  },
+  "logical_agents": {
+   "value": 100,
+   "source": "prompts/prompt-v1.md",
+   "matched_record": "manage 100+ logical subagents"
+  },
+  "flagged_names": {
+   "value": 19,
+   "source": "analysis/verification/tool-model-register.md",
+   "matched_record": "Of the 19 names the study-internal rater flagged"
+  },
+  "mistral_source_entries": {
+   "value": 36,
+   "source": "data/responses/mistral-large-3.md",
+   "matched_record": "with ~36 entries"
+  },
+  "mistral_search_urls": {
+   "value": 6,
+   "source": "data/responses/mistral-large-3.md",
+   "matched_record": "roughly 6 of the ~36 entries"
+  },
+  "perplexity_sources": {
+   "value": 17,
+   "source": "data/responses/perplexity.md",
+   "matched_record": "Sources | ~17"
+  },
+  "gpt_inline_attributions": {
+   "value": 20,
+   "source": "data/responses/gpt-5.md",
+   "matched_record": "but ~20 specific inline factual attributions"
+  },
+  "gpt_urls": {
+   "value": 0,
+   "source": "data/responses/gpt-5.md",
+   "matched_record": "inline attributions, 0 URLs"
+  },
+  "deepseek_stated_ram_upper": {
+   "value": 34,
+   "source": "analysis/verification/tool-model-register.md",
+   "matched_record": "~32\u201334 GB always-loaded"
+  },
+  "deepseek_kv_lower": {
+   "value": 1,
+   "source": "analysis/verification/tool-model-register.md",
+   "matched_record": "256K context claim vs 1\u20132 GB KV"
+  },
+  "deepseek_kv_upper": {
+   "value": 2,
+   "source": "analysis/verification/tool-model-register.md",
+   "matched_record": "256K context claim vs 1\u20132 GB KV"
+  },
+  "recency_lag_months_lower": {
+   "value": 12,
+   "source": "analysis/consensus/README.md",
+   "matched_record": "~12\u201318 months behind"
+  },
+  "recency_lag_months_upper": {
+   "value": 18,
+   "source": "analysis/consensus/README.md",
+   "matched_record": "~12\u201318 months behind"
+  },
+  "zai_primary_stated_gb": {
+   "value": 5,
+   "source": "data/responses/z-ai.md",
+   "matched_record": "Qwen3-Coder-Next 8B is \"~5 GB\""
+  },
+  "zai_other_stated_gb": {
+   "value": 14,
+   "source": "data/responses/z-ai.md",
+   "matched_record": "Model Weights \u2026 ~14 GB"
+  },
+  "zai_instances": {
+   "value": 3,
+   "source": "data/responses/z-ai.md",
+   "matched_record": "3-instance concurrent"
+  },
+  "zai_utility_stated_gb": {
+   "value": 4,
+   "source": "data/responses/z-ai.md",
+   "matched_record": "GLM-4.5-Air 4-bit | ~4GB"
+  },
+  "heavy_dense": {
+   "value": 2,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "matched_record": "dense appears in 2"
+  },
+  "heavy_qwen36": {
+   "value": 1,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "matched_record": "Qwen3.6-35B-A3B in 1"
+  },
+  "vector_chroma": {
+   "value": 4,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "matched_record": "ChromaDB 4/10"
+  },
+  "vector_qdrant": {
+   "value": 1,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "matched_record": "Qdrant embedded 1/10"
+  },
+  "vector_lance": {
+   "value": 1,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "matched_record": "LanceDB/Chroma 1/10"
+  },
+  "vector_no_daemon": {
+   "value": 8,
+   "source": "analysis/consensus/consensus-matrix.md",
+   "matched_record": "no standalone vector-DB daemon initially** (8/10)"
+  }
+ },
+ "monitoring_primary_choices": {
+  "count": 2,
+  "slugs": [
+   "deepseek-expert",
+   "z-ai"
+  ],
+  "rule": "Both names in the chosen Monitoring column of the raw response, not alternatives or do-not-install lists"
+ },
+ "rapid_vendors": {
+  "count": 3,
+  "respondents": [
+   "deepseek-instant",
+   " meta-llama-4",
+   " grok-4"
+  ],
+  "source": "analysis/verification/tool-model-register.md",
+  "record": "| **Rapid-MLX** inference engine | deepseek-instant, meta-llama-4, grok-4 | `REAL` | `github.com/raullenchai/Rapid-MLX`. Began as vLLM-MLX (Wayner Barrios), renamed March 2026. Drop-in OpenAI API; works with Claude Code / Cursor / Aider. |"
+ },
+ "gemma_vendors": {
+  "count": 3,
+  "respondents": [
+   "deepseek-instant (\"26B\")",
+   " meta-llama-4",
+   " grok-4 (\"31B\")"
+  ],
+  "source": "analysis/verification/tool-model-register.md",
+  "record": "| **Gemma 4** \u2014 sizes E2B / E4B / 12B / **26B-A4B MoE** / **31B dense** | deepseek-instant (\"26B\"), meta-llama-4, grok-4 (\"31B\") | `REAL` | Released 2026-04-02 (12B Unified 2026-06). `huggingface.co/google/gemma-4-31B`, `google/gemma-4-26B-A4B-it`. **Both 26B and 31B are real variants** \u2014 the \"unstable size \u21d2 confabulated\" reasoning was invalid. |"
+ },
+ "perplexity_unverified_arxiv_ids": {
+  "count": 2,
+  "source": "data/responses/perplexity.md",
+  "record": "`2511.03690`, `2601.19139` = Nov 2025 / Jan 2026 numbering"
+ },
+ "provenance": {
+  "schema": "https://github.com/ASSERT-KTH/assert-research-agent/blob/main/schemas/provenance-v1.json",
+  "command": [
+   "python3",
+   "analysis/scripts/export_audit_results.py"
+  ],
+  "cwd": ".",
+  "inputs": [
+   {
+    "path": "data",
+    "sha256": "710af0790f8fd9a15d0b32f77993d70cf08ee9105c0e8ed9b48b70456962bb9f"
+   },
+   {
+    "path": "prompts/prompt-v1.md",
+    "sha256": "ba2acba8868b254a96897e0552dd62ccd00443bc6afd084df419ba37ba0370e0"
+   },
+   {
+    "path": "analysis/consensus",
+    "sha256": "1582488fa743993a802a8cf6be2de99308ca5e21548d18b59e43a5cb0ac388ed"
+   },
+   {
+    "path": "analysis/verification/tool-model-register.md",
+    "sha256": "343a2b7e8796983b0d46d9da9ba4d36fa6a37b4de4c68e2bf20fe6d6d9d0d6ad"
+   },
+   {
+    "path": "analysis/scoring",
+    "sha256": "ec5ceb2a059ceef2590c91156348d3131a382fe0f41b3097f582d9687bf4a961"
+   },
+   {
+    "path": "analysis/sensitivity",
+    "sha256": "e06af7d379abb06e7503994d1f4315629ff425b390dbe1ba97696e240c9a94ff"
+   },
+   {
+    "path": "analysis/citation-audit/meta-llama-4-urls.csv",
+    "sha256": "611f3371910a93e7c643d58396fc3b96b9121c974d01f73a80cc968118e82722"
+   },
+   {
+    "path": "analysis/citation-audit/evidence.csv",
+    "sha256": "ec4dc96e73bc1981ce19529f60db7fce1c0177c7deea9081af23498c646f0d57"
+   },
+   {
+    "path": "analysis/audit/sources/scores-adjudicated-before-citation-revision.csv",
+    "sha256": "748227a5401a011be46087204c15f7761bd5c7137f61ad9275b5d9f270f065b1"
+   }
+  ],
+  "commit": "3b4c25fedb40a2429db5d474c0bd3946a6f7dd74",
+  "now": "2026-11-29T10:37:20+00:00",
+  "osaudit": "0.7.0"
+ }
+}

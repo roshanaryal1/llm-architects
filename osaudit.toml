@@ -1,6 +1,6 @@
 schema = "https://github.com/ASSERT-KTH/assert-research-agent/blob/main/schemas/audit-v1.json"
 
-# Work in progress. The complete published PDF, including tables, is audited.
+# The complete published PDF, including tables, is audited.
 [paper]
 pdf = "paper/published.pdf"
 
