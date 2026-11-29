@@ -80,6 +80,12 @@ Data collection and analysis are complete, and the article is published (see **S
 
 Contribution flow is one branch + PR per issue — see [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
+The unchanged [published PDF](paper/published.pdf) is included for the
+[open science audit](analysis/audit/README.md). The root `osaudit.toml` traces
+the complete published article to recomputed results and source records.
+Run `osaudit` for static checks, or `osaudit results --inputs --rerun` to
+verify the input hashes and reproduce the evidence.
+
 ---
 
 ## Repository layout

@@ -1,0 +1,5194 @@
+schema = "https://github.com/ASSERT-KTH/assert-research-agent/blob/main/schemas/audit-v1.json"
+
+# Work in progress. The complete published PDF, including tables, is audited.
+[paper]
+pdf = "paper/published.pdf"
+
+[results]
+files = ["analysis/audit/published_results.json"]
+instruments = ["analysis/scripts/*.py", "analysis/citation-audit/tally.py", "analysis/citation-audit/claim_match.py"]
+
+[[results.depends]]
+file = "analysis/audit/published_results.json"
+instruments = ["analysis/scripts/export_audit_results.py", "analysis/scripts/sensitivity.py", "analysis/scripts/agreement.py", "analysis/scripts/consensus_split.py", "analysis/scripts/memory_budget.py", "analysis/citation-audit/tally.py", "analysis/citation-audit/claim_match.py"]
+
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 1
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 1
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 1
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "1"
+file = "paper/published.pdf"
+line = 1
+occurrence = 1
+reason = "Author-affiliation footnote marker in the published article."
+
+[[numbers.allow]]
+value = "02"
+file = "paper/published.pdf"
+line = 1
+occurrence = 1
+reason = "Publisher receipt, review, publication or copyright date."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 1
+occurrence = 1
+reason = "Publisher receipt, review, publication or copyright date."
+
+[[numbers.allow]]
+value = "04"
+file = "paper/published.pdf"
+line = 1
+occurrence = 1
+reason = "Publisher receipt, review, publication or copyright date."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 1
+occurrence = 2
+reason = "Publisher receipt, review, publication or copyright date."
+
+[[numbers.allow]]
+value = "24"
+file = "paper/published.pdf"
+line = 1
+occurrence = 1
+reason = "Publisher receipt, review, publication or copyright date."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 1
+occurrence = 3
+reason = "Publisher receipt, review, publication or copyright date."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 1
+occurrence = 1
+reason = "Publisher receipt, review, publication or copyright date."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 1
+occurrence = 4
+reason = "Publisher receipt, review, publication or copyright date."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 1
+occurrence = 5
+reason = "Publisher receipt, review, publication or copyright date."
+
+[[numbers.allow]]
+value = "4.0"
+file = "paper/published.pdf"
+line = 1
+occurrence = 1
+reason = "Creative Commons licence version identifier."
+
+[[numbers.allow]]
+value = "24"
+file = "paper/published.pdf"
+line = 1
+occurrence = 2
+reason = "Always-on operation is a task requirement, not a measured uptime: prompts/prompt-v1.md."
+
+[[numbers.allow]]
+value = "0"
+file = "paper/published.pdf"
+line = 1
+occurrence = 1
+reason = "The declared ordinal scoring scale, not a measured result: docs/rubric.md."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 1
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 1
+occurrence = 6
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 1
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 1
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 1
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 1
+occurrence = 3
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 1
+occurrence = 3
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 1
+occurrence = 3
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 1
+occurrence = 4
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 1
+occurrence = 3
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 2
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 2
+occurrence = 1
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "0"
+file = "paper/published.pdf"
+line = 2
+occurrence = 1
+reason = "The declared ordinal scoring scale, not a measured result: docs/rubric.md."
+
+[[numbers.allow]]
+value = "55"
+file = "paper/published.pdf"
+line = 2
+occurrence = 1
+reason = "Background result from Walters and Wilder, Scientific Reports (2023), doi:10.1038/s41598-023-41032-5, abstract and Tables 3-4, verified against the published article. Not a result of this study."
+
+[[numbers.allow]]
+value = "3.5"
+file = "paper/published.pdf"
+line = 2
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "18"
+file = "paper/published.pdf"
+line = 2
+occurrence = 1
+reason = "Background result from Walters and Wilder, Scientific Reports (2023), doi:10.1038/s41598-023-41032-5, abstract and Tables 3-4, verified against the published article. Not a result of this study."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 2
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "24"
+file = "paper/published.pdf"
+line = 2
+occurrence = 1
+reason = "Background result from Walters and Wilder, Scientific Reports (2023), doi:10.1038/s41598-023-41032-5, abstract and Tables 3-4, verified against the published article. Not a result of this study."
+
+[[numbers.allow]]
+value = "43"
+file = "paper/published.pdf"
+line = 2
+occurrence = 1
+reason = "Background result from Walters and Wilder, Scientific Reports (2023), doi:10.1038/s41598-023-41032-5, abstract and Tables 3-4, verified against the published article. Not a result of this study."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 2
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 2
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 2
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 2
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 2
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 2
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 2
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 2
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 2
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 2
+occurrence = 3
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "28"
+file = "paper/published.pdf"
+line = 3
+occurrence = 1
+reason = "Background summary of Chelli et al., JMIR (2024), doi:10.2196/53164, abstract: hallucination rates 28.6%-91.4%, precision at most 13.4%. The paper gives an integer summary; these are not results of this study."
+
+[[numbers.allow]]
+value = "91"
+file = "paper/published.pdf"
+line = 3
+occurrence = 1
+reason = "Background summary of Chelli et al., JMIR (2024), doi:10.2196/53164, abstract: hallucination rates 28.6%-91.4%, precision at most 13.4%. The paper gives an integer summary; these are not results of this study."
+
+[[numbers.allow]]
+value = "14"
+file = "paper/published.pdf"
+line = 3
+occurrence = 1
+reason = "Background summary of Chelli et al., JMIR (2024), doi:10.2196/53164, abstract: hallucination rates 28.6%-91.4%, precision at most 13.4%. The paper gives an integer summary; these are not results of this study."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 3
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 3
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 3
+occurrence = 2
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 3
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 3
+occurrence = 2
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 3
+occurrence = 3
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "5.6"
+file = "paper/published.pdf"
+line = 3
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "3.1"
+file = "paper/published.pdf"
+line = 3
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "3.7"
+file = "paper/published.pdf"
+line = 3
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "3.7"
+file = "paper/published.pdf"
+line = 3
+occurrence = 2
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 3
+occurrence = 2
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 3
+occurrence = 3
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 3
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 3
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 3
+occurrence = 3
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 3
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 3
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 3
+occurrence = 4
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 3
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 3
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 3
+occurrence = 5
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 3
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 4
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 4
+occurrence = 2
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4.6"
+file = "paper/published.pdf"
+line = 4
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "31"
+file = "paper/published.pdf"
+line = 4
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 4
+occurrence = 1
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "24"
+file = "paper/published.pdf"
+line = 4
+occurrence = 1
+reason = "Always-on operation is a task requirement, not a measured uptime: prompts/prompt-v1.md."
+
+[[numbers.allow]]
+value = "31"
+file = "paper/published.pdf"
+line = 4
+occurrence = 2
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 4
+occurrence = 2
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 4
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "0"
+file = "paper/published.pdf"
+line = 4
+occurrence = 1
+reason = "The declared ordinal scoring scale, not a measured result: docs/rubric.md."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 4
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 4
+occurrence = 3
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 4
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 4
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 4
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 4
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 4
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 4
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 4
+occurrence = 3
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 4
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "31"
+file = "paper/published.pdf"
+line = 5
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 5
+occurrence = 1
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "1"
+file = "paper/published.pdf"
+line = 5
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 5
+occurrence = 2
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "5.6"
+file = "paper/published.pdf"
+line = 5
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 5
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "5.6"
+file = "paper/published.pdf"
+line = 5
+occurrence = 2
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "31"
+file = "paper/published.pdf"
+line = 5
+occurrence = 2
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 5
+occurrence = 3
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "09"
+file = "paper/published.pdf"
+line = 5
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "55"
+file = "paper/published.pdf"
+line = 5
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "1"
+file = "paper/published.pdf"
+line = 5
+occurrence = 2
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "12"
+file = "paper/published.pdf"
+line = 5
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "05"
+file = "paper/published.pdf"
+line = 5
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "12"
+file = "paper/published.pdf"
+line = 5
+occurrence = 2
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "14"
+file = "paper/published.pdf"
+line = 5
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 5
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 5
+occurrence = 4
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 5
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 5
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 5
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 5
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 5
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 5
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 5
+occurrence = 3
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 5
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5.6"
+file = "paper/published.pdf"
+line = 6
+occurrence = 1
+reason = "GPT-5.6 Sol model-version identifier split across PDF lines."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 6
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "5.6"
+file = "paper/published.pdf"
+line = 6
+occurrence = 2
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 6
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 6
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 6
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 6
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 6
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 6
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 6
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 6
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 6
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 6
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "31"
+file = "paper/published.pdf"
+line = 7
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 7
+occurrence = 1
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 7
+occurrence = 1
+reason = "Prespecified weight quantization setting for the memory estimator, not a measured outcome."
+
+[[numbers.allow]]
+value = "1,000"
+file = "paper/published.pdf"
+line = 7
+occurrence = 1
+reason = "Token unit for the key-value memory estimator, declared in memory_budget.py."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 7
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 7
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 7
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 7
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 7
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 7
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 7
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 7
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 7
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 7
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "95"
+file = "paper/published.pdf"
+line = 8
+occurrence = 1
+reason = "Prespecified confidence level used by sensitivity.py and tally.py, not a measured quantity."
+
+[[numbers.allow]]
+value = "10,000"
+file = "paper/published.pdf"
+line = 8
+occurrence = 1
+reason = "Bootstrap/third-stability resample count: sensitivity.py main --boot default 10000."
+
+[[numbers.allow]]
+value = "95"
+file = "paper/published.pdf"
+line = 8
+occurrence = 2
+reason = "Prespecified confidence level used by sensitivity.py and tally.py, not a measured quantity."
+
+[[numbers.allow]]
+value = "20,000"
+file = "paper/published.pdf"
+line = 8
+occurrence = 1
+reason = "Permutation count fixed in sensitivity.py section_f: perms = 20000."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 8
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 8
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 8
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 8
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 8
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 8
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 8
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 8
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 8
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 8
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 9
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "0.40"
+file = "paper/published.pdf"
+line = 9
+occurrence = 1
+reason = "Rubric sensitivity selection threshold; the selected dimensions are declared in sensitivity.py WEAK_OR_WEAKEST."
+
+[[numbers.allow]]
+value = "10,000"
+file = "paper/published.pdf"
+line = 9
+occurrence = 1
+reason = "Bootstrap/third-stability resample count: sensitivity.py main --boot default 10000."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 9
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 9
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 9
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 9
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 9
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 9
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 9
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 9
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 9
+occurrence = 3
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 9
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "95%"
+file = "paper/published.pdf"
+line = 10
+occurrence = 1
+reason = "Prespecified confidence level used by sensitivity.py and tally.py, not a measured quantity."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 10
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 10
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 10
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 10
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 10
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 10
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 10
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 10
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 10
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 10
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "1"
+file = "paper/published.pdf"
+line = 11
+occurrence = 1
+reason = "External-storage capacity in the supplied task input: prompts/prompt-v1.md."
+
+[[numbers.allow]]
+value = "95"
+file = "paper/published.pdf"
+line = 11
+occurrence = 1
+reason = "Prespecified confidence level used by sensitivity.py and tally.py, not a measured quantity."
+
+[[numbers.allow]]
+value = "0.001"
+file = "paper/published.pdf"
+line = 11
+occurrence = 1
+reason = "Reporting threshold in p < 0.001, not the point estimate: the recomputed consensus permutation p is 0.0001."
+
+[[numbers.allow]]
+value = "95"
+file = "paper/published.pdf"
+line = 11
+occurrence = 2
+reason = "Prespecified confidence level used by sensitivity.py and tally.py, not a measured quantity."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 11
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 11
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 11
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 11
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 11
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 11
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 11
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 11
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 11
+occurrence = 3
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 11
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 12
+occurrence = 1
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 12
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 12
+occurrence = 2
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 12
+occurrence = 3
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 12
+occurrence = 4
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 12
+occurrence = 5
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "03"
+file = "paper/published.pdf"
+line = 12
+occurrence = 2
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 12
+occurrence = 2
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 12
+occurrence = 6
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "04"
+file = "paper/published.pdf"
+line = 12
+occurrence = 3
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "02"
+file = "paper/published.pdf"
+line = 12
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 12
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 12
+occurrence = 7
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 12
+occurrence = 4
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 12
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 12
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 12
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 12
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 12
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 12
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 12
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 13
+occurrence = 1
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "08"
+file = "paper/published.pdf"
+line = 13
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "13"
+file = "paper/published.pdf"
+line = 13
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 13
+occurrence = 2
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "03"
+file = "paper/published.pdf"
+line = 13
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "31"
+file = "paper/published.pdf"
+line = 13
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "1.0"
+file = "paper/published.pdf"
+line = 13
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "1.0"
+file = "paper/published.pdf"
+line = 13
+occurrence = 2
+reason = "Ornith-1.0-9B model-version identifier split across PDF lines."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 13
+occurrence = 3
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "05"
+file = "paper/published.pdf"
+line = 13
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "4.7"
+file = "paper/published.pdf"
+line = 13
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 13
+occurrence = 4
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "01"
+file = "paper/published.pdf"
+line = 13
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "19"
+file = "paper/published.pdf"
+line = 13
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 13
+occurrence = 5
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "04"
+file = "paper/published.pdf"
+line = 13
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "09"
+file = "paper/published.pdf"
+line = 13
+occurrence = 1
+reason = "Day component of cplt's creation date 2026-04-09, wrapped between PDF lines in Table 3; analysis/verification/tool-model-register.md."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 13
+occurrence = 6
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "01"
+file = "paper/published.pdf"
+line = 13
+occurrence = 2
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 13
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 13
+occurrence = 7
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "05"
+file = "paper/published.pdf"
+line = 13
+occurrence = 2
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "28"
+file = "paper/published.pdf"
+line = 13
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 13
+occurrence = 8
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "04"
+file = "paper/published.pdf"
+line = 13
+occurrence = 2
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "21"
+file = "paper/published.pdf"
+line = 13
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 13
+occurrence = 9
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "04"
+file = "paper/published.pdf"
+line = 13
+occurrence = 3
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "27"
+file = "paper/published.pdf"
+line = 13
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "1"
+file = "paper/published.pdf"
+line = 13
+occurrence = 3
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 13
+occurrence = 10
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 13
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 13
+occurrence = 11
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 13
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 13
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 13
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 13
+occurrence = 3
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 13
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 13
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 13
+occurrence = 4
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 13
+occurrence = 3
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 14
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 14
+occurrence = 2
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 14
+occurrence = 3
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4.5"
+file = "paper/published.pdf"
+line = 14
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 14
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 14
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 14
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 14
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 14
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 14
+occurrence = 3
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 14
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 14
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 14
+occurrence = 4
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 14
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+reason = "Section/phase identifier in a captured installation plan, not a measured quantity."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 15
+occurrence = 2
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 15
+occurrence = 3
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 15
+occurrence = 4
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 15
+occurrence = 5
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 15
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 15
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 15
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 15
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 15
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 15
+occurrence = 3
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 15
+occurrence = 3
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "95"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+reason = "Prespecified confidence level used by sensitivity.py and tally.py, not a measured quantity."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 16
+occurrence = 2
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 16
+occurrence = 3
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 16
+occurrence = 4
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "31"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 16
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 16
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 16
+occurrence = 5
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 16
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 16
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 16
+occurrence = 6
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 16
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "95"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+reason = "Prespecified confidence level used by sensitivity.py and tally.py, not a measured quantity."
+
+[[numbers.allow]]
+value = "95%"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+reason = "Prespecified confidence level used by sensitivity.py and tally.py, not a measured quantity."
+
+[[numbers.allow]]
+value = "5.6"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 17
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 17
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 17
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 17
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "95%"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+reason = "Prespecified confidence level used by sensitivity.py and tally.py, not a measured quantity."
+
+[[numbers.allow]]
+value = "10,000"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+reason = "Bootstrap/third-stability resample count: sensitivity.py main --boot default 10000."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 18
+occurrence = 2
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "5.6"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "95%"
+file = "paper/published.pdf"
+line = 18
+occurrence = 2
+reason = "Prespecified confidence level used by sensitivity.py and tally.py, not a measured quantity."
+
+[[numbers.allow]]
+value = "10,000"
+file = "paper/published.pdf"
+line = 18
+occurrence = 2
+reason = "Bootstrap/third-stability resample count: sensitivity.py main --boot default 10000."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 18
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 18
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 18
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 18
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "14"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+reason = "Hypothetical example illustrating a chosen score boundary; not an empirical result."
+
+[[numbers.allow]]
+value = "15"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+reason = "Hypothetical example illustrating a chosen score boundary; not an empirical result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "3.1"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 19
+occurrence = 2
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "3.7"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 19
+occurrence = 3
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 19
+occurrence = 4
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 19
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 19
+occurrence = 5
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 19
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 19
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 19
+occurrence = 6
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 19
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3.1"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 20
+occurrence = 2
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 20
+occurrence = 3
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "3.7"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 20
+occurrence = 2
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 20
+occurrence = 4
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "3.7"
+file = "paper/published.pdf"
+line = 20
+occurrence = 2
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "5.6"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "3.1"
+file = "paper/published.pdf"
+line = 20
+occurrence = 2
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 20
+occurrence = 5
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 20
+occurrence = 6
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "3.1"
+file = "paper/published.pdf"
+line = 20
+occurrence = 3
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 20
+occurrence = 8
+reason = "Grok-4 model identifier wrapped across PDF lines in Table 9."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 20
+occurrence = 9
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 20
+occurrence = 10
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 20
+occurrence = 11
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 20
+occurrence = 5
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 20
+occurrence = 6
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "3.7"
+file = "paper/published.pdf"
+line = 20
+occurrence = 3
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 20
+occurrence = 7
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 20
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 20
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 20
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 20
+occurrence = 3
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 20
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 21
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 21
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 21
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "5.6"
+file = "paper/published.pdf"
+line = 21
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "5.6"
+file = "paper/published.pdf"
+line = 21
+occurrence = 2
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 21
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 21
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 21
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 21
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 21
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 21
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 21
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 21
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 21
+occurrence = 3
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 21
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 22
+occurrence = 1
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 22
+occurrence = 1
+reason = "Prespecified weight quantization setting for the memory estimator, not a measured outcome."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 22
+occurrence = 2
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "4"
+file = "paper/published.pdf"
+line = 22
+occurrence = 3
+reason = "Model or product version identifier, as recorded in data/systems.csv or the verification register."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 22
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 22
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 22
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 22
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 22
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 22
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 22
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 22
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 22
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 22
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "31"
+file = "paper/published.pdf"
+line = 23
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 23
+occurrence = 1
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "1"
+file = "paper/published.pdf"
+line = 23
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 23
+occurrence = 2
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "1"
+file = "paper/published.pdf"
+line = 23
+occurrence = 2
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 23
+occurrence = 3
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "23"
+file = "paper/published.pdf"
+line = 23
+occurrence = 1
+reason = "Day, month or timestamp in the study's dated records; not an empirical result."
+
+[[numbers.allow]]
+value = "1.1"
+file = "paper/published.pdf"
+line = 23
+occurrence = 1
+reason = "Archived dataset release version identifier."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 23
+occurrence = 4
+reason = "Calendar year in the dated study, release evidence or publication metadata."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 23
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "2026"
+file = "paper/published.pdf"
+line = 23
+occurrence = 5
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "3"
+file = "paper/published.pdf"
+line = 23
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 23
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 23
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 23
+occurrence = 1
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "026"
+file = "paper/published.pdf"
+line = 23
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "00392"
+file = "paper/published.pdf"
+line = 23
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "5"
+file = "paper/published.pdf"
+line = 23
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "25"
+file = "paper/published.pdf"
+line = 23
+occurrence = 2
+reason = "Publisher citation, DOI, journal identifier or pagination; not a study result."
+
+[[numbers.allow]]
+value = "10.5281"
+file = "paper/published.pdf"
+line = 24
+occurrence = 1
+reason = "Zenodo DOI prefix, identifying the released evidence."
+
+[[numbers.derive]]
+value = "32"
+file = "paper/published.pdf"
+line = 1
+occurrence = 1
+expr = "published_results.memory_settings.total_gb"
+
+[[numbers.derive]]
+value = "32"
+file = "paper/published.pdf"
+line = 1
+occurrence = 2
+expr = "published_results.memory_settings.total_gb"
+
+[[numbers.derive]]
+value = "32"
+file = "paper/published.pdf"
+line = 2
+occurrence = 1
+expr = "published_results.memory_settings.total_gb"
+
+[[numbers.derive]]
+value = "32"
+file = "paper/published.pdf"
+line = 2
+occurrence = 2
+expr = "published_results.memory_settings.total_gb"
+
+[[numbers.derive]]
+value = "32"
+file = "paper/published.pdf"
+line = 4
+occurrence = 1
+expr = "published_results.memory_settings.total_gb"
+
+[[numbers.derive]]
+value = "170"
+file = "paper/published.pdf"
+line = 4
+occurrence = 1
+expr = "published_results.source_records.verified_bandwidth.value"
+
+[[numbers.derive]]
+value = "32"
+file = "paper/published.pdf"
+line = 7
+occurrence = 1
+expr = "published_results.memory_settings.total_gb"
+
+[[numbers.derive]]
+value = "32"
+file = "paper/published.pdf"
+line = 7
+occurrence = 2
+expr = "published_results.memory_settings.total_gb"
+
+[[numbers.derive]]
+value = "11.5"
+file = "paper/published.pdf"
+line = 7
+occurrence = 1
+expr = "published_results.memory_settings.reserve_gb"
+
+[[numbers.derive]]
+value = "11.5"
+file = "paper/published.pdf"
+line = 7
+occurrence = 2
+expr = "published_results.memory_settings.reserve_gb"
+
+[[numbers.derive]]
+value = "32"
+file = "paper/published.pdf"
+line = 8
+occurrence = 1
+expr = "published_results.memory_settings.total_gb"
+
+[[numbers.derive]]
+value = "11.5"
+file = "paper/published.pdf"
+line = 8
+occurrence = 1
+expr = "published_results.memory_settings.reserve_gb"
+
+[[numbers.derive]]
+value = "32"
+file = "paper/published.pdf"
+line = 11
+occurrence = 1
+expr = "published_results.memory_settings.total_gb"
+
+[[numbers.derive]]
+value = "170"
+file = "paper/published.pdf"
+line = 14
+occurrence = 1
+expr = "published_results.source_records.verified_bandwidth.value"
+
+[[numbers.derive]]
+value = "170"
+file = "paper/published.pdf"
+line = 14
+occurrence = 2
+expr = "published_results.source_records.verified_bandwidth.value"
+
+[[numbers.derive]]
+value = "300"
+file = "paper/published.pdf"
+line = 14
+occurrence = 1
+expr = "published_results.source_records.meta_claimed_bandwidth.value"
+
+[[numbers.derive]]
+value = "32"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+expr = "published_results.memory_settings.total_gb"
+
+[[numbers.derive]]
+value = "32"
+file = "paper/published.pdf"
+line = 15
+occurrence = 2
+expr = "published_results.memory_settings.total_gb"
+
+[[numbers.derive]]
+value = "32"
+file = "paper/published.pdf"
+line = 15
+occurrence = 3
+expr = "published_results.memory_settings.total_gb"
+
+[[numbers.derive]]
+value = "32"
+file = "paper/published.pdf"
+line = 15
+occurrence = 4
+expr = "published_results.memory_settings.total_gb"
+
+[[numbers.derive]]
+value = "32"
+file = "paper/published.pdf"
+line = 15
+occurrence = 5
+expr = "published_results.memory_settings.total_gb"
+
+[[numbers.derive]]
+value = "170"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+expr = "published_results.source_records.verified_bandwidth.value"
+
+[[numbers.derive]]
+value = "170"
+file = "paper/published.pdf"
+line = 15
+occurrence = 2
+expr = "published_results.source_records.verified_bandwidth.value"
+
+[[numbers.derive]]
+value = "300"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+expr = "published_results.source_records.meta_claimed_bandwidth.value"
+
+[[numbers.derive]]
+value = "11.5"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+expr = "published_results.memory_settings.reserve_gb"
+
+[[numbers.derive]]
+value = "32"
+file = "paper/published.pdf"
+line = 21
+occurrence = 1
+expr = "published_results.memory_settings.total_gb"
+
+[[numbers.derive]]
+value = "32"
+file = "paper/published.pdf"
+line = 22
+occurrence = 1
+expr = "published_results.memory_settings.total_gb"
+
+[[numbers.derive]]
+value = "1.5"
+file = "paper/published.pdf"
+line = 7
+occurrence = 1
+expr = "published_results.memory_settings.workers_gb"
+
+[[numbers.derive]]
+value = "0.5"
+file = "paper/published.pdf"
+line = 7
+occurrence = 1
+expr = "published_results.memory_settings.db_gb"
+
+[[numbers.derive]]
+value = "2.5"
+file = "paper/published.pdf"
+line = 7
+occurrence = 1
+expr = "published_results.memory_settings.browser_gb"
+
+[[numbers.derive]]
+value = "512"
+file = "paper/published.pdf"
+line = 4
+occurrence = 1
+expr = "published_results.source_records.internal_ssd_gb.value"
+
+[[numbers.derive]]
+value = "37"
+file = "paper/published.pdf"
+line = 5
+occurrence = 1
+expr = "published_results.agreement_summary.disagreement_count"
+
+[[numbers.derive]]
+value = "100"
+file = "paper/published.pdf"
+line = 11
+occurrence = 1
+expr = "published_results.source_records.logical_agents.value"
+
+[[numbers.derive]]
+value = "3.4"
+file = "paper/published.pdf"
+line = 11
+occurrence = 1
+expr = "published_results.consensus[0].mean_diff"
+
+[[numbers.derive]]
+value = "49"
+file = "paper/published.pdf"
+line = 11
+occurrence = 1
+expr = "published_results.wilson_intervals[\"8\"].lo_whole_percent"
+
+[[numbers.derive]]
+value = "94"
+file = "paper/published.pdf"
+line = 11
+occurrence = 1
+expr = "published_results.wilson_intervals[\"8\"].hi_whole_percent"
+
+[[numbers.derive]]
+value = "153"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+expr = "published_results.source_records.verified_low_memory_bandwidth.value"
+
+[[numbers.derive]]
+value = "128"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+expr = "published_results.source_records.deepseek_upgrade_ram.value"
+
+[[numbers.derive]]
+value = "40"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+expr = "published_results.source_records.verified_primary_parameters_billions.value / 2"
+
+[[numbers.derive]]
+value = "97"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+expr = "published_results.recorded_anchor_citation_count.approximate_urls"
+
+[[numbers.derive]]
+value = "0.6"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+expr = "published_results.citation_audit.wilson_lo * 100"
+
+[[numbers.derive]]
+value = "0.28"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+expr = "published_results.agreement_summary.mean_kendall"
+
+[[numbers.derive]]
+value = "0.36"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+expr = "published_results.agreement_summary.mean_spearman"
+
+[[numbers.derive]]
+value = "0.45"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+expr = "published_results.agreement_summary.llm_alpha"
+
+[[numbers.derive]]
+value = "3.6"
+file = "paper/published.pdf"
+line = 22
+occurrence = 1
+expr = "published_results.bootstrap[23].point - published_results.bootstrap[21].point"
+
+[[numbers.derive]]
+value = "6%"
+file = "paper/published.pdf"
+line = 10
+occurrence = 1
+expr = "published_results.wilson_intervals[\"2\"].lo_percent / 100"
+
+[[numbers.derive]]
+value = "51%"
+file = "paper/published.pdf"
+line = 10
+occurrence = 1
+expr = "published_results.wilson_intervals[\"2\"].hi_percent / 100"
+
+[[numbers.derive]]
+value = "49%"
+file = "paper/published.pdf"
+line = 10
+occurrence = 1
+expr = "published_results.wilson_intervals[\"8\"].lo_percent / 100"
+
+[[numbers.derive]]
+value = "94%"
+file = "paper/published.pdf"
+line = 10
+occurrence = 1
+expr = "published_results.wilson_intervals[\"8\"].hi_percent / 100"
+
+[[numbers.derive]]
+value = "4.8"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+expr = "published_results.memory[11][\"rstar_kv_x1.0\"]"
+
+[[numbers.derive]]
+value = "3.5"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+expr = "published_results.memory[5][\"rstar_kv_x1.0\"]"
+
+[[numbers.derive]]
+value = "2.7"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+expr = "published_results.memory[15][\"rstar_kv_x1.0\"]"
+
+[[numbers.derive]]
+value = "0.7"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+expr = "-published_results.memory[1][\"rstar_kv_x1.0\"]"
+
+[[numbers.derive]]
+value = "1.8"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+expr = "-published_results.memory[1][\"rstar_kv_x2.0\"]"
+
+[[numbers.derive]]
+value = "0.2"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+expr = "-published_results.memory[1][\"rstar_kv_x0.5\"]"
+
+[[numbers.derive]]
+value = "4.2"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+expr = "published_results.memory[16][\"rstar_kv_x2.0\"]"
+
+[[numbers.derive]]
+value = "0.49"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+expr = "published_results.bootstrap[0].point"
+
+[[numbers.derive]]
+value = "0.33"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+expr = "published_results.bootstrap[0].lo"
+
+[[numbers.derive]]
+value = "0.63"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+expr = "published_results.bootstrap[0].hi"
+
+[[numbers.derive]]
+value = "0.64"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+expr = "published_results.bootstrap[1].point"
+
+[[numbers.derive]]
+value = "0.47"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+expr = "published_results.bootstrap[1].lo"
+
+[[numbers.derive]]
+value = "0.76"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+expr = "published_results.bootstrap[1].hi"
+
+[[numbers.derive]]
+value = "0.73"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+expr = "published_results.bootstrap[2].point"
+
+[[numbers.derive]]
+value = "0.61"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+expr = "published_results.bootstrap[2].lo"
+
+[[numbers.derive]]
+value = "0.83"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+expr = "published_results.bootstrap[2].hi"
+
+[[numbers.derive]]
+value = "0.60"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+expr = "published_results.bootstrap[3].point"
+
+[[numbers.derive]]
+value = "0.41"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+expr = "published_results.bootstrap[3].lo"
+
+[[numbers.derive]]
+value = "0.73"
+file = "paper/published.pdf"
+line = 17
+occurrence = 2
+expr = "published_results.bootstrap[3].hi"
+
+[[numbers.derive]]
+value = "0.46"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+expr = "published_results.bootstrap[4].point"
+
+[[numbers.derive]]
+value = "0.36"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+expr = "published_results.bootstrap[4].lo"
+
+[[numbers.derive]]
+value = "0.54"
+file = "paper/published.pdf"
+line = 17
+occurrence = 2
+expr = "published_results.bootstrap[4].hi"
+
+[[numbers.derive]]
+value = "0.54"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+expr = "published_results.agreement_summary.ac1_unweighted"
+
+[[numbers.derive]]
+value = "0.15"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+expr = "published_results.bootstrap[5].point"
+
+[[numbers.derive]]
+value = "0.15"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+expr = "published_results.bootstrap[5].point"
+
+[[numbers.derive]]
+value = "0.14"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+expr = "published_results.bootstrap[13].point"
+
+[[numbers.derive]]
+value = "0.66"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+expr = "published_results.bootstrap[9].point"
+
+[[numbers.derive]]
+value = "0.70"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+expr = "published_results.bootstrap[7].point"
+
+[[numbers.derive]]
+value = "0.08"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+expr = "published_results.bootstrap[16].point"
+
+[[numbers.derive]]
+value = "0.71"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+expr = "published_results.bootstrap[14].point"
+
+[[numbers.derive]]
+value = "0.64"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+expr = "-published_results.bootstrap[16].lo"
+
+[[numbers.derive]]
+value = "0.75"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+expr = "published_results.bootstrap[16].hi"
+
+[[numbers.derive]]
+value = "0.24"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+expr = "published_results.bootstrap[6].lo"
+
+[[numbers.derive]]
+value = "0.24"
+file = "paper/published.pdf"
+line = 18
+occurrence = 2
+expr = "published_results.bootstrap[14].lo"
+
+[[numbers.derive]]
+value = "0.84"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+expr = "published_results.rater_exclusion[1].rho_vs_adjudicated"
+
+[[numbers.derive]]
+value = "0.84"
+file = "paper/published.pdf"
+line = 20
+occurrence = 2
+expr = "published_results.rater_exclusion[1].rho_vs_adjudicated"
+
+[[numbers.derive]]
+value = "0.87"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+expr = "published_results.rater_exclusion[2].rho_vs_adjudicated"
+
+[[numbers.derive]]
+value = "0.87"
+file = "paper/published.pdf"
+line = 20
+occurrence = 2
+expr = "published_results.rater_exclusion[2].rho_vs_adjudicated"
+
+[[numbers.derive]]
+value = "0.56"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+expr = "published_results.rater_exclusion[4].rho_vs_adjudicated"
+
+[[numbers.derive]]
+value = "0.56"
+file = "paper/published.pdf"
+line = 20
+occurrence = 2
+expr = "published_results.rater_exclusion[4].rho_vs_adjudicated"
+
+[[numbers.derive]]
+value = "0.40"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+expr = "published_results.rater_exclusion[5].rho_vs_adjudicated"
+
+[[numbers.derive]]
+value = "0.40"
+file = "paper/published.pdf"
+line = 20
+occurrence = 2
+expr = "published_results.rater_exclusion[5].rho_vs_adjudicated"
+
+[[numbers.derive]]
+value = "0.46"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+expr = "published_results.bootstrap[4].point"
+
+[[numbers.derive]]
+value = "0.86"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+expr = "published_results.dimension_sensitivity[4].rho_vs_full"
+
+[[numbers.derive]]
+value = "0.86"
+file = "paper/published.pdf"
+line = 21
+occurrence = 1
+expr = "published_results.dimension_sensitivity[4].rho_vs_full"
+
+[[numbers.derive]]
+value = "3.5"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+expr = "published_results.thirds[2].rank"
+
+[[numbers.derive]]
+value = "3.5"
+file = "paper/published.pdf"
+line = 19
+occurrence = 2
+expr = "published_results.thirds[3].rank"
+
+[[numbers.derive]]
+value = "85"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+expr = "published_results.third_stability_whole_percent[\"z-ai\"]"
+
+[[numbers.derive]]
+value = "76"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+expr = "published_results.third_stability_whole_percent[\"perplexity\"]"
+
+[[numbers.derive]]
+value = "75"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+expr = "published_results.third_stability_whole_percent[\"qwen-3.7-plus\"]"
+
+[[numbers.derive]]
+value = "74"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+expr = "published_results.third_stability_whole_percent[\"mistral-large-3\"]"
+
+[[numbers.derive]]
+value = "29"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+expr = "published_results.third_stability_whole_percent[\"grok-4\"]"
+
+[[numbers.derive]]
+value = "39"
+file = "paper/published.pdf"
+line = 1
+occurrence = 1
+expr = "published_results.corpus.decision_axes"
+
+[[numbers.derive]]
+value = "10"
+file = "paper/published.pdf"
+line = 1
+occurrence = 1
+expr = "published_results.consensus[0].structural_median"
+
+[[numbers.derive]]
+value = "5"
+file = "paper/published.pdf"
+line = 1
+occurrence = 2
+expr = "published_results.consensus[0].product_median"
+
+[[numbers.derive]]
+value = "10"
+file = "paper/published.pdf"
+line = 1
+occurrence = 2
+expr = "published_results.corpus.nonanchor_systems"
+
+[[numbers.derive]]
+value = "19"
+file = "paper/published.pdf"
+line = 1
+occurrence = 1
+expr = "published_results.source_records.flagged_names.value"
+
+[[numbers.derive]]
+value = "19"
+file = "paper/published.pdf"
+line = 1
+occurrence = 2
+expr = "published_results.source_records.flagged_names.value"
+
+[[numbers.derive]]
+value = "13"
+file = "paper/published.pdf"
+line = 1
+occurrence = 1
+expr = "published_results.citation_audit.source_tier.primary"
+
+[[numbers.derive]]
+value = "20"
+file = "paper/published.pdf"
+line = 1
+occurrence = 1
+expr = "published_results.citation_audit.forks"
+
+[[numbers.derive]]
+value = "39"
+file = "paper/published.pdf"
+line = 2
+occurrence = 1
+expr = "published_results.corpus.decision_axes"
+
+[[numbers.derive]]
+value = "13"
+file = "paper/published.pdf"
+line = 4
+occurrence = 1
+expr = "published_results.corpus.base_responses"
+
+[[numbers.derive]]
+value = "11"
+file = "paper/published.pdf"
+line = 4
+occurrence = 1
+expr = "published_results.corpus.canonical_systems"
+
+[[numbers.derive]]
+value = "10"
+file = "paper/published.pdf"
+line = 4
+occurrence = 1
+expr = "published_results.corpus.nonanchor_systems"
+
+[[numbers.derive]]
+value = "13"
+file = "paper/published.pdf"
+line = 4
+occurrence = 2
+expr = "published_results.corpus.base_responses"
+
+[[numbers.derive]]
+value = "39"
+file = "paper/published.pdf"
+line = 4
+occurrence = 1
+expr = "published_results.corpus.decision_axes"
+
+[[numbers.derive]]
+value = "39"
+file = "paper/published.pdf"
+line = 4
+occurrence = 2
+expr = "published_results.corpus.decision_axes"
+
+[[numbers.derive]]
+value = "18"
+file = "paper/published.pdf"
+line = 6
+occurrence = 1
+expr = "published_results.corpus.max_rubric_total"
+
+[[numbers.derive]]
+value = "0"
+file = "paper/published.pdf"
+line = 6
+occurrence = 1
+expr = "published_results.clean_perplexity_scores[\"deepseek-expert\"].D3"
+
+[[numbers.derive]]
+value = "23"
+file = "paper/published.pdf"
+line = 7
+occurrence = 1
+expr = "published_results.citation_audit.wayback_snapshots"
+
+[[numbers.derive]]
+value = "7"
+file = "paper/published.pdf"
+line = 7
+occurrence = 1
+expr = "published_results.memory_settings.os_gb"
+
+[[numbers.derive]]
+value = "2"
+file = "paper/published.pdf"
+line = 7
+occurrence = 1
+expr = "published_results.memory_settings.headroom_gb"
+
+[[numbers.derive]]
+value = "7"
+file = "paper/published.pdf"
+line = 7
+occurrence = 2
+expr = "published_results.memory_settings.os_gb"
+
+[[numbers.derive]]
+value = "7"
+file = "paper/published.pdf"
+line = 8
+occurrence = 1
+expr = "published_results.memory_settings.os_gb"
+
+[[numbers.derive]]
+value = "4"
+file = "paper/published.pdf"
+line = 9
+occurrence = 2
+expr = "published_results.consensus_count_records.heavy_local_model.count"
+
+[[numbers.derive]]
+value = "2"
+file = "paper/published.pdf"
+line = 9
+occurrence = 1
+expr = "published_results.source_records.heavy_dense.value"
+
+[[numbers.derive]]
+value = "1"
+file = "paper/published.pdf"
+line = 9
+occurrence = 1
+expr = "published_results.source_records.heavy_qwen36.value"
+
+[[numbers.derive]]
+value = "5"
+file = "paper/published.pdf"
+line = 9
+occurrence = 1
+expr = "published_results.consensus_count_records.orchestration_framework.count"
+
+[[numbers.derive]]
+value = "7"
+file = "paper/published.pdf"
+line = 10
+occurrence = 1
+expr = "published_results.consensus_count_records.coding_agent.count"
+
+[[numbers.derive]]
+value = "8"
+file = "paper/published.pdf"
+line = 10
+occurrence = 1
+expr = "published_results.source_records.vector_no_daemon.value"
+
+[[numbers.derive]]
+value = "4"
+file = "paper/published.pdf"
+line = 10
+occurrence = 1
+expr = "published_results.consensus_count_records.vector_db.count"
+
+[[numbers.derive]]
+value = "4"
+file = "paper/published.pdf"
+line = 10
+occurrence = 2
+expr = "published_results.source_records.vector_chroma.value"
+
+[[numbers.derive]]
+value = "1"
+file = "paper/published.pdf"
+line = 10
+occurrence = 1
+expr = "published_results.source_records.vector_qdrant.value"
+
+[[numbers.derive]]
+value = "1"
+file = "paper/published.pdf"
+line = 10
+occurrence = 2
+expr = "published_results.source_records.vector_lance.value"
+
+[[numbers.derive]]
+value = "8"
+file = "paper/published.pdf"
+line = 10
+occurrence = 2
+expr = "published_results.consensus_count_records.task_queue.count"
+
+[[numbers.derive]]
+value = "2"
+file = "paper/published.pdf"
+line = 10
+occurrence = 1
+expr = "published_results.corpus.nonanchor_systems - published_results.consensus_count_records.task_queue.count"
+
+[[numbers.derive]]
+value = "8"
+file = "paper/published.pdf"
+line = 10
+occurrence = 3
+expr = "published_results.consensus_count_records.cloud_dependence.count"
+
+[[numbers.derive]]
+value = "2"
+file = "paper/published.pdf"
+line = 10
+occurrence = 2
+expr = "published_results.corpus.nonanchor_systems - published_results.consensus_count_records.cloud_dependence.count"
+
+[[numbers.derive]]
+value = "2"
+file = "paper/published.pdf"
+line = 10
+occurrence = 3
+expr = "published_results.monitoring_primary_choices.count"
+
+[[numbers.derive]]
+value = "10"
+file = "paper/published.pdf"
+line = 10
+occurrence = 1
+expr = "published_results.corpus.nonanchor_systems"
+
+[[numbers.derive]]
+value = "10"
+file = "paper/published.pdf"
+line = 10
+occurrence = 2
+expr = "published_results.corpus.nonanchor_systems"
+
+[[numbers.derive]]
+value = "2"
+file = "paper/published.pdf"
+line = 10
+occurrence = 4
+expr = "published_results.wilson_intervals[\"2\"].count"
+
+[[numbers.derive]]
+value = "8"
+file = "paper/published.pdf"
+line = 10
+occurrence = 4
+expr = "published_results.wilson_intervals[\"8\"].count"
+
+[[numbers.derive]]
+value = "39"
+file = "paper/published.pdf"
+line = 11
+occurrence = 1
+expr = "published_results.corpus.decision_axes"
+
+[[numbers.derive]]
+value = "10"
+file = "paper/published.pdf"
+line = 11
+occurrence = 1
+expr = "published_results.corpus.nonanchor_systems"
+
+[[numbers.derive]]
+value = "10"
+file = "paper/published.pdf"
+line = 11
+occurrence = 2
+expr = "published_results.corpus.nonanchor_systems"
+
+[[numbers.derive]]
+value = "33"
+file = "paper/published.pdf"
+line = 11
+occurrence = 1
+expr = "published_results.consensus_axes.total"
+
+[[numbers.derive]]
+value = "24"
+file = "paper/published.pdf"
+line = 11
+occurrence = 1
+expr = "published_results.consensus_axes.structural.axes"
+
+[[numbers.derive]]
+value = "10"
+file = "paper/published.pdf"
+line = 11
+occurrence = 3
+expr = "published_results.corpus.nonanchor_systems"
+
+[[numbers.derive]]
+value = "10"
+file = "paper/published.pdf"
+line = 11
+occurrence = 4
+expr = "published_results.corpus.nonanchor_systems"
+
+[[numbers.derive]]
+value = "10"
+file = "paper/published.pdf"
+line = 11
+occurrence = 5
+expr = "published_results.corpus.nonanchor_systems"
+
+[[numbers.derive]]
+value = "18"
+file = "paper/published.pdf"
+line = 11
+occurrence = 1
+expr = "published_results.consensus_axes.structural.unanimous_or_near"
+
+[[numbers.derive]]
+value = "24"
+file = "paper/published.pdf"
+line = 11
+occurrence = 2
+expr = "published_results.consensus_axes.structural.axes"
+
+[[numbers.derive]]
+value = "5"
+file = "paper/published.pdf"
+line = 11
+occurrence = 1
+expr = "published_results.consensus[0].product_median"
+
+[[numbers.derive]]
+value = "10"
+file = "paper/published.pdf"
+line = 11
+occurrence = 6
+expr = "published_results.corpus.nonanchor_systems"
+
+[[numbers.derive]]
+value = "10"
+file = "paper/published.pdf"
+line = 11
+occurrence = 7
+expr = "published_results.corpus.nonanchor_systems"
+
+[[numbers.derive]]
+value = "10"
+file = "paper/published.pdf"
+line = 12
+occurrence = 1
+expr = "published_results.corpus.nonanchor_systems"
+
+[[numbers.derive]]
+value = "24"
+file = "paper/published.pdf"
+line = 12
+occurrence = 1
+expr = "published_results.consensus_axes.structural.axes"
+
+[[numbers.derive]]
+value = "9"
+file = "paper/published.pdf"
+line = 12
+occurrence = 1
+expr = "published_results.consensus_axes.product.axes"
+
+[[numbers.derive]]
+value = "19"
+file = "paper/published.pdf"
+line = 12
+occurrence = 1
+expr = "published_results.source_records.flagged_names.value"
+
+[[numbers.derive]]
+value = "19"
+file = "paper/published.pdf"
+line = 12
+occurrence = 2
+expr = "published_results.source_records.flagged_names.value"
+
+[[numbers.derive]]
+value = "19"
+file = "paper/published.pdf"
+line = 12
+occurrence = 3
+expr = "published_results.source_records.flagged_names.value"
+
+[[numbers.derive]]
+value = "3"
+file = "paper/published.pdf"
+line = 12
+occurrence = 1
+expr = "published_results.rapid_vendors.count"
+
+[[numbers.derive]]
+value = "3"
+file = "paper/published.pdf"
+line = 12
+occurrence = 3
+expr = "published_results.gemma_vendors.count"
+
+[[numbers.derive]]
+value = "19"
+file = "paper/published.pdf"
+line = 13
+occurrence = 2
+expr = "published_results.source_records.flagged_names.value"
+
+[[numbers.derive]]
+value = "19"
+file = "paper/published.pdf"
+line = 13
+occurrence = 3
+expr = "published_results.source_records.flagged_names.value"
+
+[[numbers.derive]]
+value = "19"
+file = "paper/published.pdf"
+line = 13
+occurrence = 4
+expr = "published_results.source_records.flagged_names.value"
+
+[[numbers.derive]]
+value = "5"
+file = "paper/published.pdf"
+line = 14
+occurrence = 1
+expr = "published_results.source_records.zai_primary_stated_gb.value"
+
+[[numbers.derive]]
+value = "5"
+file = "paper/published.pdf"
+line = 14
+occurrence = 2
+expr = "published_results.source_records.zai_primary_stated_gb.value"
+
+[[numbers.derive]]
+value = "14"
+file = "paper/published.pdf"
+line = 14
+occurrence = 1
+expr = "published_results.source_records.zai_other_stated_gb.value"
+
+[[numbers.derive]]
+value = "3"
+file = "paper/published.pdf"
+line = 14
+occurrence = 1
+expr = "published_results.source_records.zai_instances.value"
+
+[[numbers.derive]]
+value = "13"
+file = "paper/published.pdf"
+line = 14
+occurrence = 1
+expr = "published_results.citation_audit.source_tier.primary"
+
+[[numbers.derive]]
+value = "20"
+file = "paper/published.pdf"
+line = 14
+occurrence = 1
+expr = "published_results.citation_audit.forks"
+
+[[numbers.derive]]
+value = "4"
+file = "paper/published.pdf"
+line = 14
+occurrence = 4
+expr = "published_results.source_records.zai_utility_stated_gb.value"
+
+[[numbers.derive]]
+value = "1"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+expr = "published_results.source_records.deepseek_kv_lower.value"
+
+[[numbers.derive]]
+value = "2"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+expr = "published_results.source_records.deepseek_kv_upper.value"
+
+[[numbers.derive]]
+value = "34"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+expr = "published_results.source_records.deepseek_stated_ram_upper.value"
+
+[[numbers.derive]]
+value = "9"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+expr = "published_results.memory_settings.headless_reserve_gb"
+
+[[numbers.derive]]
+value = "7"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+expr = "published_results.memory_settings.os_gb"
+
+[[numbers.derive]]
+value = "0"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+expr = "published_results.adjudicated_scores[\"z-ai\"].D1"
+
+[[numbers.derive]]
+value = "1"
+file = "paper/published.pdf"
+line = 15
+occurrence = 2
+expr = "published_results.rater_scores[\"gpt-5.6-sol\"][\"claude-sonnet-5\"].D1"
+
+[[numbers.derive]]
+value = "2"
+file = "paper/published.pdf"
+line = 15
+occurrence = 2
+expr = "published_results.rater_scores[\"rater-1\"][\"claude-sonnet-5\"].D1"
+
+[[numbers.derive]]
+value = "12"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+expr = "published_results.source_records.recency_lag_months_lower.value"
+
+[[numbers.derive]]
+value = "18"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+expr = "published_results.source_records.recency_lag_months_upper.value"
+
+[[numbers.derive]]
+value = "13"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+expr = "published_results.corpus.base_responses"
+
+[[numbers.derive]]
+value = "18"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+expr = "published_results.citation_audit.supports.partial"
+
+[[numbers.derive]]
+value = "13"
+file = "paper/published.pdf"
+line = 16
+occurrence = 2
+expr = "published_results.citation_audit.unknown_at_capture"
+
+[[numbers.derive]]
+value = "2"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+expr = "published_results.citation_audit.failure_fraction_whole_percent"
+
+[[numbers.derive]]
+value = "2"
+file = "paper/published.pdf"
+line = 16
+occurrence = 2
+expr = "published_results.citation_audit.failures"
+
+[[numbers.derive]]
+value = "8"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+expr = "published_results.citation_audit.wilson_hi_whole_percent"
+
+[[numbers.derive]]
+value = "15"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+expr = "published_results.citation_audit.inclusive_fraction_whole_percent"
+
+[[numbers.derive]]
+value = "15"
+file = "paper/published.pdf"
+line = 16
+occurrence = 2
+expr = "published_results.citation_audit.inclusive_failures"
+
+[[numbers.derive]]
+value = "9"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+expr = "published_results.citation_audit.inclusive_wilson_lo_whole_percent"
+
+[[numbers.derive]]
+value = "24"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+expr = "published_results.citation_audit.inclusive_wilson_hi_whole_percent"
+
+[[numbers.derive]]
+value = "13"
+file = "paper/published.pdf"
+line = 16
+occurrence = 3
+expr = "published_results.citation_audit.unknown_at_capture"
+
+[[numbers.derive]]
+value = "13"
+file = "paper/published.pdf"
+line = 16
+occurrence = 4
+expr = "published_results.citation_audit.source_tier.primary"
+
+[[numbers.derive]]
+value = "20"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+expr = "published_results.citation_audit.forks"
+
+[[numbers.derive]]
+value = "1"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+expr = "published_results.adjudicated_scores[\"meta-llama-4\"].D6"
+
+[[numbers.derive]]
+value = "17"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+expr = "published_results.source_records.perplexity_sources.value"
+
+[[numbers.derive]]
+value = "2"
+file = "paper/published.pdf"
+line = 16
+occurrence = 3
+expr = "published_results.perplexity_unverified_arxiv_ids.count"
+
+[[numbers.derive]]
+value = "36"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+expr = "published_results.source_records.mistral_source_entries.value"
+
+[[numbers.derive]]
+value = "6"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+expr = "published_results.source_records.mistral_search_urls.value"
+
+[[numbers.derive]]
+value = "20"
+file = "paper/published.pdf"
+line = 16
+occurrence = 2
+expr = "published_results.source_records.gpt_inline_attributions.value"
+
+[[numbers.derive]]
+value = "0"
+file = "paper/published.pdf"
+line = 16
+occurrence = 1
+expr = "published_results.source_records.gpt_urls.value"
+
+[[numbers.derive]]
+value = "18"
+file = "paper/published.pdf"
+line = 16
+occurrence = 2
+expr = "published_results.citation_audit.supports.partial"
+
+[[numbers.derive]]
+value = "13"
+file = "paper/published.pdf"
+line = 16
+occurrence = 5
+expr = "published_results.citation_audit.source_tier.primary"
+
+[[numbers.derive]]
+value = "20"
+file = "paper/published.pdf"
+line = 16
+occurrence = 3
+expr = "published_results.citation_audit.forks"
+
+[[numbers.derive]]
+value = "13"
+file = "paper/published.pdf"
+line = 16
+occurrence = 6
+expr = "published_results.citation_audit.unknown_at_capture"
+
+[[numbers.derive]]
+value = "2"
+file = "paper/published.pdf"
+line = 16
+occurrence = 4
+expr = "published_results.citation_audit.failures"
+
+[[numbers.derive]]
+value = "9"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+expr = "published_results.adjudicated_scores[\"deepseek-instant\"].total"
+
+[[numbers.derive]]
+value = "8"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+expr = "published_results.adjudicated_scores[\"deepseek-expert\"].total"
+
+[[numbers.derive]]
+value = "6"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+expr = "published_results.adjudicated_scores[\"deepseek-instant-deepthink\"].total"
+
+[[numbers.derive]]
+value = "8"
+file = "paper/published.pdf"
+line = 17
+occurrence = 2
+expr = "published_results.adjudicated_scores[\"deepseek-expert\"].total"
+
+[[numbers.derive]]
+value = "9"
+file = "paper/published.pdf"
+line = 17
+occurrence = 2
+expr = "published_results.adjudicated_scores[\"deepseek-instant\"].total"
+
+[[numbers.derive]]
+value = "6"
+file = "paper/published.pdf"
+line = 17
+occurrence = 2
+expr = "published_results.adjudicated_scores[\"deepseek-instant-deepthink\"].total"
+
+[[numbers.derive]]
+value = "18"
+file = "paper/published.pdf"
+line = 17
+occurrence = 1
+expr = "published_results.corpus.max_rubric_total"
+
+[[numbers.derive]]
+value = "18"
+file = "paper/published.pdf"
+line = 17
+occurrence = 2
+expr = "published_results.corpus.max_rubric_total"
+
+[[numbers.derive]]
+value = "13"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+expr = "published_results.corpus.base_responses"
+
+[[numbers.derive]]
+value = "0.23"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+expr = "-published_results.agreement_summary.llm_strong_dimension_min"
+
+[[numbers.derive]]
+value = "0.58"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+expr = "published_results.agreement_summary.llm_strong_dimension_max"
+
+[[numbers.derive]]
+value = "13"
+file = "paper/published.pdf"
+line = 18
+occurrence = 2
+expr = "published_results.corpus.base_responses"
+
+[[numbers.derive]]
+value = "2"
+file = "paper/published.pdf"
+line = 18
+occurrence = 1
+expr = "published_results.rater_scores[\"deepseek-chat\"][\"perplexity\"].D1"
+
+[[numbers.derive]]
+value = "10"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+expr = "published_results.clean_gpt_reproduction_count"
+
+[[numbers.derive]]
+value = "13"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+expr = "published_results.corpus.base_responses"
+
+[[numbers.derive]]
+value = "18"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+expr = "published_results.thirds[0].adjudicated"
+
+[[numbers.derive]]
+value = "1"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+expr = "published_results.thirds[0].rank"
+
+[[numbers.derive]]
+value = "14"
+file = "paper/published.pdf"
+line = 19
+occurrence = 2
+expr = "published_results.thirds[0].rater_min"
+
+[[numbers.derive]]
+value = "18"
+file = "paper/published.pdf"
+line = 19
+occurrence = 2
+expr = "published_results.thirds[0].rater_max"
+
+[[numbers.derive]]
+value = "15"
+file = "paper/published.pdf"
+line = 19
+occurrence = 2
+expr = "published_results.thirds[1].adjudicated"
+
+[[numbers.derive]]
+value = "2"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+expr = "published_results.thirds[1].rank"
+
+[[numbers.derive]]
+value = "13"
+file = "paper/published.pdf"
+line = 19
+occurrence = 2
+expr = "published_results.thirds[1].rater_min"
+
+[[numbers.derive]]
+value = "17"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+expr = "published_results.thirds[1].rater_max"
+
+[[numbers.derive]]
+value = "14"
+file = "paper/published.pdf"
+line = 19
+occurrence = 3
+expr = "published_results.thirds[2].adjudicated"
+
+[[numbers.derive]]
+value = "11"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+expr = "published_results.thirds[2].rater_min"
+
+[[numbers.derive]]
+value = "16"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+expr = "published_results.thirds[2].rater_max"
+
+[[numbers.derive]]
+value = "14"
+file = "paper/published.pdf"
+line = 19
+occurrence = 4
+expr = "published_results.thirds[3].adjudicated"
+
+[[numbers.derive]]
+value = "11"
+file = "paper/published.pdf"
+line = 19
+occurrence = 2
+expr = "published_results.thirds[3].rater_min"
+
+[[numbers.derive]]
+value = "16"
+file = "paper/published.pdf"
+line = 19
+occurrence = 2
+expr = "published_results.thirds[3].rater_max"
+
+[[numbers.derive]]
+value = "12"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+expr = "published_results.thirds[4].adjudicated"
+
+[[numbers.derive]]
+value = "6"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+expr = "published_results.thirds[4].rank"
+
+[[numbers.derive]]
+value = "12"
+file = "paper/published.pdf"
+line = 19
+occurrence = 2
+expr = "published_results.thirds[4].rater_min"
+
+[[numbers.derive]]
+value = "16"
+file = "paper/published.pdf"
+line = 19
+occurrence = 3
+expr = "published_results.thirds[4].rater_max"
+
+[[numbers.derive]]
+value = "12"
+file = "paper/published.pdf"
+line = 19
+occurrence = 3
+expr = "published_results.thirds[5].adjudicated"
+
+[[numbers.derive]]
+value = "6"
+file = "paper/published.pdf"
+line = 19
+occurrence = 2
+expr = "published_results.thirds[5].rank"
+
+[[numbers.derive]]
+value = "11"
+file = "paper/published.pdf"
+line = 19
+occurrence = 3
+expr = "published_results.thirds[5].rater_min"
+
+[[numbers.derive]]
+value = "17"
+file = "paper/published.pdf"
+line = 19
+occurrence = 2
+expr = "published_results.thirds[5].rater_max"
+
+[[numbers.derive]]
+value = "12"
+file = "paper/published.pdf"
+line = 19
+occurrence = 4
+expr = "published_results.thirds[6].adjudicated"
+
+[[numbers.derive]]
+value = "6"
+file = "paper/published.pdf"
+line = 19
+occurrence = 3
+expr = "published_results.thirds[6].rank"
+
+[[numbers.derive]]
+value = "11"
+file = "paper/published.pdf"
+line = 19
+occurrence = 4
+expr = "published_results.thirds[6].rater_min"
+
+[[numbers.derive]]
+value = "15"
+file = "paper/published.pdf"
+line = 19
+occurrence = 3
+expr = "published_results.thirds[6].rater_max"
+
+[[numbers.derive]]
+value = "11"
+file = "paper/published.pdf"
+line = 19
+occurrence = 5
+expr = "published_results.thirds[7].adjudicated"
+
+[[numbers.derive]]
+value = "8"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+expr = "published_results.thirds[7].rank"
+
+[[numbers.derive]]
+value = "9"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+expr = "published_results.thirds[7].rater_min"
+
+[[numbers.derive]]
+value = "15"
+file = "paper/published.pdf"
+line = 19
+occurrence = 4
+expr = "published_results.thirds[7].rater_max"
+
+[[numbers.derive]]
+value = "9"
+file = "paper/published.pdf"
+line = 19
+occurrence = 2
+expr = "published_results.thirds[8].adjudicated"
+
+[[numbers.derive]]
+value = "9"
+file = "paper/published.pdf"
+line = 19
+occurrence = 3
+expr = "published_results.thirds[8].rank"
+
+[[numbers.derive]]
+value = "10"
+file = "paper/published.pdf"
+line = 19
+occurrence = 2
+expr = "published_results.thirds[8].rater_min"
+
+[[numbers.derive]]
+value = "15"
+file = "paper/published.pdf"
+line = 19
+occurrence = 5
+expr = "published_results.thirds[8].rater_max"
+
+[[numbers.derive]]
+value = "8"
+file = "paper/published.pdf"
+line = 19
+occurrence = 2
+expr = "published_results.thirds[9].adjudicated"
+
+[[numbers.derive]]
+value = "10"
+file = "paper/published.pdf"
+line = 19
+occurrence = 3
+expr = "published_results.thirds[9].rank"
+
+[[numbers.derive]]
+value = "9"
+file = "paper/published.pdf"
+line = 19
+occurrence = 4
+expr = "published_results.thirds[9].rater_min"
+
+[[numbers.derive]]
+value = "15"
+file = "paper/published.pdf"
+line = 19
+occurrence = 6
+expr = "published_results.thirds[9].rater_max"
+
+[[numbers.derive]]
+value = "6"
+file = "paper/published.pdf"
+line = 19
+occurrence = 4
+expr = "published_results.thirds[10].adjudicated"
+
+[[numbers.derive]]
+value = "11"
+file = "paper/published.pdf"
+line = 19
+occurrence = 6
+expr = "published_results.thirds[10].rank"
+
+[[numbers.derive]]
+value = "7"
+file = "paper/published.pdf"
+line = 19
+occurrence = 1
+expr = "published_results.thirds[10].rater_min"
+
+[[numbers.derive]]
+value = "15"
+file = "paper/published.pdf"
+line = 19
+occurrence = 7
+expr = "published_results.thirds[10].rater_max"
+
+[[numbers.derive]]
+value = "5"
+file = "paper/published.pdf"
+line = 19
+occurrence = 2
+expr = "published_results.thirds[11].adjudicated"
+
+[[numbers.derive]]
+value = "12"
+file = "paper/published.pdf"
+line = 19
+occurrence = 5
+expr = "published_results.thirds[11].rank"
+
+[[numbers.derive]]
+value = "5"
+file = "paper/published.pdf"
+line = 19
+occurrence = 3
+expr = "published_results.thirds[11].rater_min"
+
+[[numbers.derive]]
+value = "12"
+file = "paper/published.pdf"
+line = 19
+occurrence = 6
+expr = "published_results.thirds[11].rater_max"
+
+[[numbers.derive]]
+value = "12"
+file = "paper/published.pdf"
+line = 19
+occurrence = 7
+expr = "published_results.adjudicated_scores[\"meta-llama-4\"].total"
+
+[[numbers.derive]]
+value = "11"
+file = "paper/published.pdf"
+line = 19
+occurrence = 7
+expr = "published_results.historical_meta_score.total"
+
+[[numbers.derive]]
+value = "15"
+file = "paper/published.pdf"
+line = 19
+occurrence = 8
+expr = "published_results.adjudicated_scores[\"claude-sonnet-5\"].total"
+
+[[numbers.derive]]
+value = "6"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+expr = "published_results.rater_exclusion[1].moved_count"
+
+[[numbers.derive]]
+value = "4"
+file = "paper/published.pdf"
+line = 20
+occurrence = 7
+expr = "published_results.rater_exclusion[2].moved_count"
+
+[[numbers.derive]]
+value = "2"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+expr = "published_results.rater_exclusion[3].moved_count"
+
+[[numbers.derive]]
+value = "7"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+expr = "published_results.rater_exclusion[4].moved_count"
+
+[[numbers.derive]]
+value = "8"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+expr = "published_results.rater_exclusion[5].moved_count"
+
+[[numbers.derive]]
+value = "2"
+file = "paper/published.pdf"
+line = 20
+occurrence = 2
+expr = "published_results.rater_exclusion[6].moved_count"
+
+[[numbers.derive]]
+value = "0"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+expr = "published_results.single_dimension_movement.min"
+
+[[numbers.derive]]
+value = "1"
+file = "paper/published.pdf"
+line = 20
+occurrence = 1
+expr = "published_results.single_dimension_movement.max"
+
+[[numbers.derive]]
+value = "3"
+file = "paper/published.pdf"
+line = 20
+occurrence = 3
+expr = "published_results.dimension_sensitivity[3].moved_count"
+
+[[numbers.derive]]
+value = "3"
+file = "paper/published.pdf"
+line = 20
+occurrence = 4
+expr = "published_results.dimension_sensitivity[4].moved_count"
+
+[[numbers.derive]]
+value = "15"
+file = "paper/published.pdf"
+line = 21
+occurrence = 1
+expr = "published_results.corpus.prompt_comparison_captures"
+
+[[numbers.derive]]
+value = "19"
+file = "paper/published.pdf"
+line = 21
+occurrence = 1
+expr = "published_results.source_records.flagged_names.value"
+
+[[numbers.derive]]
+value = "9"
+file = "paper/published.pdf"
+line = 22
+occurrence = 1
+expr = "published_results.memory_settings.headless_reserve_gb"
+
+[[numbers.derive]]
+value = "18"
+file = "paper/published.pdf"
+line = 22
+occurrence = 1
+expr = "published_results.corpus.max_rubric_total"
+
+[[numbers.derive]]
+value = "13"
+file = "paper/published.pdf"
+line = 22
+occurrence = 1
+expr = "published_results.citation_audit.unknown_at_capture"
+
+[[numbers.derive]]
+value = "13"
+file = "paper/published.pdf"
+line = 23
+occurrence = 1
+expr = "published_results.corpus.base_responses"
+
+[[numbers.allow]]
+value = "12"
+file = "paper/published.pdf"
+line = 4
+occurrence = 1
+reason = "Hardware configuration supplied as the study task input, not an observed experimental outcome: prompts/prompt-v1.md."
+
+[[numbers.allow]]
+value = "16"
+file = "paper/published.pdf"
+line = 4
+occurrence = 1
+reason = "Hardware configuration supplied as the study task input, not an observed experimental outcome: prompts/prompt-v1.md."
+
+[[numbers.allow]]
+value = "1"
+file = "paper/published.pdf"
+line = 4
+occurrence = 1
+reason = "Hardware configuration supplied as the study task input, not an observed experimental outcome: prompts/prompt-v1.md."
+
+[[numbers.allow]]
+value = "1"
+file = "paper/published.pdf"
+line = 6
+occurrence = 1
+reason = "Declared scoring rule for unresolved entities or the rubric's hard anchors: docs/rubric.md."
+
+[[numbers.allow]]
+value = "0"
+file = "paper/published.pdf"
+line = 10
+occurrence = 1
+reason = "A zero-cloud-spend design requirement, not a measured cost; analysis/consensus/consensus-matrix.md cloud_dependence."
+
+[[numbers.allow]]
+value = "1"
+file = "paper/published.pdf"
+line = 14
+occurrence = 1
+reason = "Declared scoring rule for unresolved entities or the rubric's hard anchors: docs/rubric.md."
+
+[[numbers.allow]]
+value = "1"
+file = "paper/published.pdf"
+line = 14
+occurrence = 2
+reason = "Declared scoring rule for unresolved entities or the rubric's hard anchors: docs/rubric.md."
+
+[[numbers.allow]]
+value = "0"
+file = "paper/published.pdf"
+line = 14
+occurrence = 1
+reason = "Declared scoring rule for unresolved entities or the rubric's hard anchors: docs/rubric.md."
+
+[[numbers.allow]]
+value = "2"
+file = "paper/published.pdf"
+line = 15
+occurrence = 3
+reason = "Declared scoring rule for unresolved entities or the rubric's hard anchors: docs/rubric.md."
+
+[[numbers.allow]]
+value = "24"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+reason = "Memory-capacity variants in the hardware specification, not study outcomes: analysis/verification/tool-model-register.md."
+
+[[numbers.allow]]
+value = "16"
+file = "paper/published.pdf"
+line = 15
+occurrence = 1
+reason = "Memory-capacity variants in the hardware specification, not study outcomes: analysis/verification/tool-model-register.md."
+
+[[numbers.allow]]
+value = "17"
+file = "paper/published.pdf"
+line = 22
+occurrence = 1
+reason = "Proposed synthesis configuration, explicitly not empirically validated as optimal; see the Synthesised reference architecture section."
+
+[[numbers.allow]]
+value = "20"
+file = "paper/published.pdf"
+line = 22
+occurrence = 1
+reason = "Proposed synthesis configuration, explicitly not empirically validated as optimal; see the Synthesised reference architecture section."
