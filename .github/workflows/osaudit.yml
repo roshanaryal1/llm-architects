@@ -33,5 +33,7 @@ jobs:
         run: |
           pdftotext -v
           osaudit --json
+      - name: Reproduce the PDF extraction regression
+        run: python -m unittest discover -s analysis/audit/tests -v
       - name: Verify input hashes and reproduce the evidence
         run: osaudit results --inputs --rerun --timeout 120
