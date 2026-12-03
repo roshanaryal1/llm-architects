@@ -59,8 +59,11 @@ available for review in their original records.
 ## PDF extraction compatibility
 
 The [endorsement review](https://github.com/monperrus/arxiv-endorsement/pull/74#issuecomment-7368660606)
-reported 33 unused numeric entries. Reading-order PDF extraction reproduces that
-count and all 30 entry locations displayed in the review. It places some table
+reported 33 unused numeric entries. Reading-order PDF extraction with hyphens
+preserved reproduces that count and all 30 entry locations displayed in the
+review. Default reading-order extraction on the Ubuntu versions tested produces
+39 findings, including those same entries and six hyphenation-related findings.
+Reading-order extraction places some table
 cells on isolated numeric lines, which the auditor masks as page or section
 numbers. For example, page 20 contains `0.84` in both the prose and Table 9;
 reading-order extraction leaves only one auditable occurrence.
