@@ -55,3 +55,31 @@ remain in `analysis/scoring/`.
 This audit establishes mechanical traceability and reproducibility. The source
 coding, historical verification decisions, and scientific conclusions remain
 available for review in their original records.
+
+## PDF extraction compatibility
+
+The [endorsement review](https://github.com/monperrus/arxiv-endorsement/pull/74#issuecomment-7368660606)
+reported 33 unused numeric entries. Reading-order PDF extraction with hyphens
+preserved reproduces that count and all 30 entry locations displayed in the
+review. Default reading-order extraction on the Ubuntu versions tested produces
+39 findings, including those same entries and six hyphenation-related findings.
+Reading-order extraction places some table
+cells on isolated numeric lines, which the auditor masks as page or section
+numbers. For example, page 20 contains `0.84` in both the prose and Table 9;
+reading-order extraction leaves only one auditable occurrence.
+
+The pinned auditor calls `pdftotext -layout`. Its output preserves those table
+cells, and the unchanged configuration passes. The comparison identifies an
+extraction mode that reproduces the reported findings; it does not establish
+which binary or checkout the external checker used.
+
+Run the regression comparison after installing the pinned auditor above:
+
+```sh
+python3 -m unittest discover -s analysis/audit/tests -v
+```
+
+The comparison checks numeric findings using both extraction modes. CI also runs
+the unmodified `osaudit --json` and full reproduction checks separately, on
+Ubuntu 22.04, 24.04, and 26.04. The paper, empirical results, and scoped mappings
+are retained unchanged.
